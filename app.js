@@ -200,7 +200,8 @@
     const d = (item.applicationDeadline || "").toLowerCase();
     if (!d || d === "unknown") return "unknown";
     if (d.includes("rolling") || d.includes("ongoing") || d.includes("apply anytime")) return "rolling";
-    if (d.includes("closed") || d.includes("not currently open") || d.includes("inactive")) return "closed";
+    if (/\bclosed\b/.test(d) || d.includes("not currently open") || d.includes("inactive")) return "closed";
+    if (d.startsWith("not disclosed")) return "unknown";
     return "dated";
   }
 

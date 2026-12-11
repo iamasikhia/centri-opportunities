@@ -27623,8 +27623,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://innovationdepot.org/membership/incubation/",
-    "isNew": true
+    "source": "https://innovationdepot.org/membership/incubation/"
   },
   {
     "id": "missouri-innovation-center",
@@ -27657,8 +27656,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://www.missouriinnovation.com/",
-    "isNew": true
+    "source": "https://www.missouriinnovation.com/"
   },
   {
     "id": "bounce-innovation-hub-incubator",
@@ -27691,8 +27689,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://bouncehub.org/incubator",
-    "isNew": true
+    "source": "https://bouncehub.org/incubator"
   },
   {
     "id": "sid-martin-biotech-incubator",
@@ -27723,8 +27720,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://innovate.research.ufl.edu/accelerate/apply/",
-    "isNew": true
+    "source": "https://innovate.research.ufl.edu/accelerate/apply/"
   },
   {
     "id": "ohio-university-innovation-center",
@@ -27757,8 +27753,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://www.ohio.edu/research/innovation/entrepreneurs/apply",
-    "isNew": true
+    "source": "https://www.ohio.edu/research/innovation/entrepreneurs/apply"
   },
   {
     "id": "arrowhead-center-space-incubator",
@@ -27792,8 +27787,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://arrowheadcenter.nmsu.edu/program/space/index.html",
-    "isNew": true
+    "source": "https://arrowheadcenter.nmsu.edu/program/space/index.html"
   },
   {
     "id": "harlem-biospace",
@@ -27824,8 +27818,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://www.harlembiospace.com/",
-    "isNew": true
+    "source": "https://www.harlembiospace.com/"
   },
   {
     "id": "delaware-innovation-space-labs",
@@ -27858,8 +27851,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://innovationspace.org/lab-space/",
-    "isNew": true
+    "source": "https://innovationspace.org/lab-space/"
   },
   {
     "id": "uconn-technology-incubation-program",
@@ -27892,8 +27884,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://innovation.uconn.edu/incubator/",
-    "isNew": true
+    "source": "https://innovation.uconn.edu/incubator/"
   },
   {
     "id": "ucf-business-incubation-program",
@@ -27924,8 +27915,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://incubator.ucf.edu/launch-your-startup/",
-    "isNew": true
+    "source": "https://incubator.ucf.edu/launch-your-startup/"
   },
   {
     "id": "spark-incubator-ut-research-park",
@@ -27958,8 +27948,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://www.tnresearchpark.org/spark/incubator",
-    "isNew": true
+    "source": "https://www.tnresearchpark.org/spark/incubator"
   },
   {
     "id": "new-orleans-bioinnovation-center",
@@ -27991,8 +27980,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://www.neworleansbio.com/leasing",
-    "isNew": true
+    "source": "https://www.neworleansbio.com/leasing"
   },
   {
     "id": "lsu-innovation-park-incubator",
@@ -28024,8 +28012,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://www.lsu.edu/innovation/innovation-park/space/index.php",
-    "isNew": true
+    "source": "https://www.lsu.edu/innovation/innovation-park/space/index.php"
   },
   {
     "id": "ku-innovation-park-incubator",
@@ -28058,8 +28045,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://kuinnovationpark.com/startup-incubator-in-lawrence",
-    "isNew": true
+    "source": "https://kuinnovationpark.com/startup-incubator-in-lawrence"
   },
   {
     "id": "university-enterprise-labs",
@@ -28090,8 +28076,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://www.uelmn.org/",
-    "isNew": true
+    "source": "https://www.uelmn.org/"
   },
   {
     "id": "mge-innovation-center",
@@ -28124,8 +28109,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://universityresearchpark.org/property/",
-    "isNew": true
+    "source": "https://universityresearchpark.org/property/"
   },
   {
     "id": "hudsonalpha-primer-lab",
@@ -28157,8 +28141,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://www.hudsonalpha.org/primerlab/",
-    "isNew": true
+    "source": "https://www.hudsonalpha.org/primerlab/"
   },
   {
     "id": "uaci-university-of-arizona-center-for-innovation",
@@ -28191,8 +28174,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://uaci.com/apply",
-    "isNew": true
+    "source": "https://uaci.com/apply"
   },
   {
     "id": "ann-arbor-spark-incubator",
@@ -28223,8 +28205,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://annarborusa.org/spark-services/startup-services/incubator-programs/",
-    "isNew": true
+    "source": "https://annarborusa.org/spark-services/startup-services/incubator-programs/"
   },
   {
     "id": "techtown-detroit-start-studio",
@@ -28256,8 +28237,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://techtowndetroit.org/what-we-do/tech-programs/start-studio/",
-    "isNew": true
+    "source": "https://techtowndetroit.org/what-we-do/tech-programs/start-studio/"
   },
   {
     "id": "overline",
@@ -28287,8 +28267,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://overline.vc",
-    "isNew": true
+    "source": "https://overline.vc"
   },
   {
     "id": "m25",
@@ -28319,8 +28298,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://www.m25vc.com/pitch",
-    "isNew": true
+    "source": "https://www.m25vc.com/pitch"
   },
   {
     "id": "xfactor-ventures",
@@ -28350,8 +28328,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://www.xfactor.ventures/contact",
-    "isNew": true
+    "source": "https://www.xfactor.ventures/contact"
   },
   {
     "id": "matchstick-ventures",
@@ -28381,8 +28358,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://www.matchstick.vc/connect",
-    "isNew": true
+    "source": "https://www.matchstick.vc/connect"
   },
   {
     "id": "mighty-capital",
@@ -28413,8 +28389,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://mighty.capital/for-founders/",
-    "isNew": true
+    "source": "https://mighty.capital/for-founders/"
   },
   {
     "id": "redbud-vc",
@@ -28444,8 +28419,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://redbud.vc/pitch",
-    "isNew": true
+    "source": "https://redbud.vc/pitch"
   },
   {
     "id": "pebblebed",
@@ -28476,8 +28450,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://pebblebed.com",
-    "isNew": true
+    "source": "https://pebblebed.com"
   },
   {
     "id": "notation-capital",
@@ -28508,8 +28481,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://notation.vc",
-    "isNew": true
+    "source": "https://notation.vc"
   },
   {
     "id": "long-journey-ventures",
@@ -28539,8 +28511,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://www.longjourney.vc",
-    "isNew": true
+    "source": "https://www.longjourney.vc"
   },
   {
     "id": "flying-fish-ventures",
@@ -28570,8 +28541,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://www.flyingfish.vc",
-    "isNew": true
+    "source": "https://www.flyingfish.vc"
   },
   {
     "id": "1984-ventures",
@@ -28603,8 +28573,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://1984.vc/apply",
-    "isNew": true
+    "source": "https://1984.vc/apply"
   },
   {
     "id": "boxgroup",
@@ -28634,8 +28603,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://www.boxgroup.com/about",
-    "isNew": true
+    "source": "https://www.boxgroup.com/about"
   },
   {
     "id": "garuda-ventures",
@@ -28668,8 +28636,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://www.garuda.vc/faq",
-    "isNew": true
+    "source": "https://www.garuda.vc/faq"
   },
   {
     "id": "fellows-fund",
@@ -28699,8 +28666,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://fellowsfundvc.com",
-    "isNew": true
+    "source": "https://fellowsfundvc.com"
   },
   {
     "id": "rarebreed-ventures",
@@ -28730,8 +28696,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://www.rarebreed.vc",
-    "isNew": true
+    "source": "https://www.rarebreed.vc"
   },
   {
     "id": "next-frontier-capital",
@@ -28764,8 +28729,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://nextfrontiercapital.com/pitch-us",
-    "isNew": true
+    "source": "https://nextfrontiercapital.com/pitch-us"
   },
   {
     "id": "pareto-holdings",
@@ -28795,8 +28759,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://www.pareto20.com",
-    "isNew": true
+    "source": "https://www.pareto20.com"
   },
   {
     "id": "bread-and-butter-ventures",
@@ -28828,8 +28791,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://www.breadandbutterventures.com",
-    "isNew": true
+    "source": "https://www.breadandbutterventures.com"
   },
   {
     "id": "capital-f",
@@ -28861,8 +28823,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://www.capitalf.vc",
-    "isNew": true
+    "source": "https://www.capitalf.vc"
   },
   {
     "id": "access-venture-partners",
@@ -28894,8 +28855,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://accessvp.com/contact/",
-    "isNew": true
+    "source": "https://accessvp.com/contact/"
   },
   {
     "id": "builders-vc",
@@ -28928,8 +28888,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://www.builders.vc/contact.html",
-    "isNew": true
+    "source": "https://www.builders.vc/contact.html"
   },
   {
     "id": "alumni-ventures",
@@ -28959,8 +28918,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://www.av.vc/for-founders",
-    "isNew": true
+    "source": "https://www.av.vc/for-founders"
   },
   {
     "id": "posthog-for-startups",
@@ -28992,8 +28950,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://posthog.com/startups",
-    "isNew": true
+    "source": "https://posthog.com/startups"
   },
   {
     "id": "render-for-startups",
@@ -29025,8 +28982,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://render.com/startups",
-    "isNew": true
+    "source": "https://render.com/startups"
   },
   {
     "id": "github-for-startups",
@@ -29058,8 +29014,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://github.com/enterprise/startups",
-    "isNew": true
+    "source": "https://github.com/enterprise/startups"
   },
   {
     "id": "gitlab-for-startups",
@@ -29090,8 +29045,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://about.gitlab.com/solutions/startups/",
-    "isNew": true
+    "source": "https://about.gitlab.com/solutions/startups/"
   },
   {
     "id": "temporal-cloud-for-startups",
@@ -29123,8 +29077,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://temporal.io/startup",
-    "isNew": true
+    "source": "https://temporal.io/startup"
   },
   {
     "id": "qdrant-for-startups",
@@ -29154,8 +29107,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://qdrant.tech/qdrant-for-startups/",
-    "isNew": true
+    "source": "https://qdrant.tech/qdrant-for-startups/"
   },
   {
     "id": "fly-io-for-startups",
@@ -29187,8 +29139,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://fly.io/startups",
-    "isNew": true
+    "source": "https://fly.io/startups"
   },
   {
     "id": "livekit-startup-program",
@@ -29220,8 +29171,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://www.livekit.io/startups",
-    "isNew": true
+    "source": "https://www.livekit.io/startups"
   },
   {
     "id": "neo4j-startup-program",
@@ -29253,8 +29203,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://neo4j.com/startups/",
-    "isNew": true
+    "source": "https://neo4j.com/startups/"
   },
   {
     "id": "langsmith-for-startups",
@@ -29284,8 +29233,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://www.langchain.com/startups",
-    "isNew": true
+    "source": "https://www.langchain.com/startups"
   },
   {
     "id": "runpod-startup-program",
@@ -29315,8 +29263,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://www.runpod.io/startup-program",
-    "isNew": true
+    "source": "https://www.runpod.io/startup-program"
   },
   {
     "id": "massventures-start-grants",
@@ -29349,8 +29296,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://www.mass-ventures.com/start-program-info",
-    "isNew": true
+    "source": "https://www.mass-ventures.com/start-program-info"
   },
   {
     "id": "nebraska-sbir-sttr-matching-grant",
@@ -29383,8 +29329,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://opportunity.nebraska.gov/programs/business/sbir-sttr/",
-    "isNew": true
+    "source": "https://opportunity.nebraska.gov/programs/business/sbir-sttr/"
   },
   {
     "id": "solana-foundation-grants",
@@ -29414,8 +29359,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://solana.org/grants-funding",
-    "isNew": true
+    "source": "https://solana.org/grants-funding"
   },
   {
     "id": "darpa-dso-office-wide-baa",
@@ -29448,8 +29392,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://www.grants.gov/search-results-detail/363738",
-    "isNew": true
+    "source": "https://www.grants.gov/search-results-detail/363738"
   },
   {
     "id": "darpa-ipto-office-wide-baa",
@@ -29482,8 +29425,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://www.grants.gov/search-results-detail/362905",
-    "isNew": true
+    "source": "https://www.grants.gov/search-results-detail/362905"
   },
   {
     "id": "darpa-tto-office-wide-baa",
@@ -29515,8 +29457,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://www.grants.gov/search-results-detail/359782",
-    "isNew": true
+    "source": "https://www.grants.gov/search-results-detail/359782"
   },
   {
     "id": "doe-aspect-chemical-scale-up",
@@ -29548,8 +29489,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://www.grants.gov/search-results-detail/363815",
-    "isNew": true
+    "source": "https://www.grants.gov/search-results-detail/363815"
   },
   {
     "id": "doe-advanced-nuclear-licensing-cost-share",
@@ -29581,8 +29521,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://www.grants.gov/search-results-detail/358100",
-    "isNew": true
+    "source": "https://www.grants.gov/search-results-detail/358100"
   },
   {
     "id": "nih-blueprint-neurotherapeutics-biologics",
@@ -29612,8 +29551,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://www.grants.gov/search-results-detail/356610",
-    "isNew": true
+    "source": "https://www.grants.gov/search-results-detail/356610"
   },
   {
     "id": "noaa-bycatch-reduction-engineering-program",
@@ -29645,8 +29583,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://www.grants.gov/search-results-detail/363692",
-    "isNew": true
+    "source": "https://www.grants.gov/search-results-detail/363692"
   },
   {
     "category": "Competition",
@@ -29679,8 +29616,7 @@ window.OPPORTUNITIES = [
       "Phase 1 needs only a 6-page narrative and short prototype video",
       "AI tools permitted if disclosed"
     ],
-    "source": "https://nourishchallenge.org",
-    "isNew": true
+    "source": "https://nourishchallenge.org"
   },
   {
     "category": "Competition",
@@ -29714,8 +29650,7 @@ window.OPPORTUNITIES = [
       "Scored competition and awards March 2027",
       "Civilian healthcare applications alongside defense use"
     ],
-    "source": "https://www.darpa.mil/research/challenges/surgical",
-    "isNew": true
+    "source": "https://www.darpa.mil/research/challenges/surgical"
   },
   {
     "category": "Competition",
@@ -29748,8 +29683,7 @@ window.OPPORTUNITIES = [
       "Addresses a gap where ~75% of pre-hospital combat care goes unrecorded",
       "Awards announced March 26, 2027"
     ],
-    "source": "https://www.darpa.mil/research/challenges/d2",
-    "isNew": true
+    "source": "https://www.darpa.mil/research/challenges/d2"
   },
   {
     "category": "Competition",
@@ -29780,8 +29714,7 @@ window.OPPORTUNITIES = [
       "Finals tied to the Governor's economic development conference",
       "Connections to South Dakota's entrepreneurial support network"
     ],
-    "source": "https://www.southdakotagiantvision.com/",
-    "isNew": true
+    "source": "https://www.southdakotagiantvision.com/"
   },
   {
     "category": "Competition",
@@ -29813,8 +29746,7 @@ window.OPPORTUNITIES = [
       "Pitch at the International Space Development Conference in Los Angeles",
       "Requires a complete preliminary business plan"
     ],
-    "source": "https://nss.org/nss-congratulates-the-winners-of-the-2026-rothblatt-business-plan-competition/",
-    "isNew": true
+    "source": "https://nss.org/nss-congratulates-the-winners-of-the-2026-rothblatt-business-plan-competition/"
   },
   {
     "category": "Competition",
@@ -29845,8 +29777,7 @@ window.OPPORTUNITIES = [
       "Tiered prizes starting at 250 votes",
       "Builds pitch practice and audience exposure"
     ],
-    "source": "https://www.founderslive.com/",
-    "isNew": true
+    "source": "https://www.founderslive.com/"
   },
   {
     "category": "Competition",
@@ -29878,8 +29809,7 @@ window.OPPORTUNITIES = [
       "Focus on underrepresented, immigrant and refugee entrepreneurs",
       "Finale at MCC Institute for the Culinary Arts, Omaha"
     ],
-    "source": "https://wepitchblack.com/",
-    "isNew": true
+    "source": "https://wepitchblack.com/"
   },
   {
     "category": "Competition",
@@ -29913,8 +29843,7 @@ window.OPPORTUNITIES = [
       "Live finalist pitch in spring 2027",
       "Kickoff networking event October 27, 2026"
     ],
-    "source": "https://queensstartup.org/",
-    "isNew": true
+    "source": "https://queensstartup.org/"
   },
   {
     "id": "blue-ridge-labs-founder-fellowship",
@@ -29956,8 +29885,7 @@ window.OPPORTUNITIES = [
       "Fitalyst"
     ],
     "lastVerified": "2026-10-19",
-    "source": "https://robinhood.org/our-work/blue-ridge-labs/founder-fellowship",
-    "isNew": true
+    "source": "https://robinhood.org/our-work/blue-ridge-labs/founder-fellowship"
   },
   {
     "id": "fifty-years-5050",
@@ -29998,8 +29926,7 @@ window.OPPORTUNITIES = [
       "Powerhouse Bio"
     ],
     "lastVerified": "2026-10-19",
-    "source": "https://www.fiftyyears.com/5050",
-    "isNew": true
+    "source": "https://www.fiftyyears.com/5050"
   },
   {
     "id": "basis-fellowship",
@@ -30033,7 +29960,6 @@ window.OPPORTUNITIES = [
     "notableAlumni": [],
     "lastVerified": "2026-11-04",
     "source": "https://basisfellowship.org/",
-    "isNew": true,
     "topListSeed": true
   },
   {
@@ -30067,8 +29993,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://astera.org/residency/",
-    "isNew": true
+    "source": "https://astera.org/residency/"
   },
   {
     "id": "catalyze-impact",
@@ -30101,8 +30026,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://www.catalyze-impact.org/",
-    "isNew": true
+    "source": "https://www.catalyze-impact.org/"
   },
   {
     "id": "oshaughnessy-fellowships",
@@ -30136,8 +30060,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://www.osvfellowship.com/",
-    "isNew": true
+    "source": "https://www.osvfellowship.com/"
   },
   {
     "id": "nycedc-founder-fellowship",
@@ -30168,8 +30091,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://edc.nyc/founder-fellowship",
-    "isNew": true
+    "source": "https://edc.nyc/founder-fellowship"
   },
   {
     "id": "sequoia-open-source-fellowship",
@@ -30206,8 +30128,7 @@ window.OPPORTUNITIES = [
       "Chatbot Arena team"
     ],
     "lastVerified": "2026-10-19",
-    "source": "https://www.sequoiacap.com/oss",
-    "isNew": true
+    "source": "https://www.sequoiacap.com/oss"
   },
   {
     "id": "founders-dojo-residency",
@@ -30240,8 +30161,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://foundersdojo.fund/residency",
-    "isNew": true
+    "source": "https://foundersdojo.fund/residency"
   },
   {
     "id": "harbor-accelerator-2027",
@@ -30272,8 +30192,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://harborec.org/accelerator",
-    "isNew": true
+    "source": "https://harborec.org/accelerator"
   },
   {
     "id": "starterstudio-pre-seed-accelerator",
@@ -30304,8 +30223,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://www.starterstudio.org/seed-stage-accelerator/",
-    "isNew": true
+    "source": "https://www.starterstudio.org/seed-stage-accelerator/"
   },
   {
     "id": "curql-accelerate",
@@ -30343,8 +30261,7 @@ window.OPPORTUNITIES = [
       "Penny"
     ],
     "lastVerified": "2026-10-19",
-    "source": "https://curql.com/accelerator",
-    "isNew": true
+    "source": "https://curql.com/accelerator"
   },
   {
     "id": "miller-center-accelerator",
@@ -30376,8 +30293,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://millercenterglobal.org/accelerator/",
-    "isNew": true
+    "source": "https://millercenterglobal.org/accelerator/"
   },
   {
     "id": "towson-startup-accelerator-2027",
@@ -30408,8 +30324,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://www.towson.edu/startup/programs/community-entrepreneurship/accelerator/apply.html",
-    "isNew": true
+    "source": "https://www.towson.edu/startup/programs/community-entrepreneurship/accelerator/apply.html"
   },
   {
     "id": "launchvt-accelerator",
@@ -30441,8 +30356,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://lccvermont.org/launchvt",
-    "isNew": true
+    "source": "https://lccvermont.org/launchvt"
   },
   {
     "id": "venture-for-climatetech",
@@ -30474,8 +30388,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://forclimatetech.org/venture-for-climatetech/",
-    "isNew": true
+    "source": "https://forclimatetech.org/venture-for-climatetech/"
   },
   {
     "id": "awesome-inc-fellowship",
@@ -30509,8 +30422,7 @@ window.OPPORTUNITIES = [
       "WeatherCheck"
     ],
     "lastVerified": "2026-10-19",
-    "source": "https://www.awesomeinc.org/fellowship",
-    "isNew": true
+    "source": "https://www.awesomeinc.org/fellowship"
   },
   {
     "id": "company-ventures-residency",
@@ -30549,8 +30461,7 @@ window.OPPORTUNITIES = [
       "Maven Clinic"
     ],
     "lastVerified": "2026-10-19",
-    "source": "https://www.companyventures.com/programs/residency",
-    "isNew": true
+    "source": "https://www.companyventures.com/programs/residency"
   },
   {
     "id": "grid110-clicks-and-mortar",
@@ -30581,8 +30492,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://grid110.org/programs",
-    "isNew": true
+    "source": "https://grid110.org/programs"
   },
   {
     "id": "inception-studio",
@@ -30613,8 +30523,7 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-19",
-    "source": "https://www.inceptionstudio.org/",
-    "isNew": true
+    "source": "https://www.inceptionstudio.org/"
   },
   {
     "id": "hbs-africa-business-club-nvc-2027",
@@ -30675,5 +30584,2831 @@ window.OPPORTUNITIES = [
     "lastVerified": "2026-11-04",
     "source": "Announcement shared by the user; https://get.tech/no-excuses-fund redirects to the official page, which blocks automated access",
     "topListSeed": true
+  },
+  {
+    "id": "cofound-solo",
+    "name": "CoFound Solo (CoFound Partners)",
+    "category": "Fellowship",
+    "region": "US",
+    "country": "USA (nationwide)",
+    "focusAreas": [
+      "AI/ML",
+      "B2B SaaS",
+      "Deep Tech",
+      "Enterprise"
+    ],
+    "stage": "Pre-idea",
+    "fundingAmount": "$500,000 upfront, plus $500K+ in cloud credits",
+    "equity": "10% equity for $500K",
+    "programLength": "Not disclosed",
+    "format": "Not disclosed",
+    "eligibility": "Individual solo founders based in the US, Canada or the UK, at ideation or the earliest days of building (no teams or established startups). Looks for B2B deep tech and applied AI in large markets; no consumer apps, services, crypto, medical devices or therapeutics. Can apply while employed or in academia; an idea is preferred but not required.",
+    "applicationDeadline": "Rolling (no deadline published)",
+    "applicationWindow": "Open; no cohort dates published",
+    "applyLink": "https://cofoundpartners.com/solo/apply",
+    "website": "https://cofoundpartners.com/solo",
+    "description": "CoFound Solo is a fellowship from venture firm CoFound Partners that invests $500K upfront in individual solo founders building applied AI and B2B deep tech companies. The firm then works with the founder on thesis, go-to-market and hiring, including recruiting a co-founder if wanted.",
+    "highlights": [
+      "$500K for 10% equity",
+      "No co-founder required",
+      "GTM coaching to land design partners",
+      "$500K+ in Google, AWS and other cloud credits"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://cofoundpartners.com/solo",
+    "isNew": true
+  },
+  {
+    "id": "cyber-fund-monastery",
+    "name": "The Monastery (cyber•Fund) — Batch 2",
+    "category": "Accelerator",
+    "region": "US",
+    "country": "San Francisco, CA, USA",
+    "focusAreas": [
+      "AI/ML",
+      "General/Any"
+    ],
+    "stage": "Seed",
+    "fundingAmount": "$2M via uncapped SAFE",
+    "equity": "5% fixed equity granted upfront, plus a $2M uncapped SAFE that converts at the next priced round",
+    "programLength": "12 weeks",
+    "format": "Hybrid: two 2-week in-person blocks in San Francisco and 8 weeks remote",
+    "eligibility": "\"Exceptional founders building ambitious companies\"; no further criteria published. Cohorts are 5-10 companies and admission is highly competitive (six teams chosen from over 5,000 applications in the last batch).",
+    "applicationDeadline": "Rolling (Batch 2 starts Jan 2027)",
+    "applicationWindow": "Rolling intakes; Batch 2 kicks off January 17, 2027 in San Francisco; first interview within 7 days and final decision within 14 days of it. Accepted teams start working with cyber•Fund immediately.",
+    "applyLink": "https://cyber.fund/apply",
+    "website": "https://cyber.fund/monastery",
+    "description": "The Monastery is cyber•Fund's 12-week hybrid accelerator, billed as taking companies from seed to Series A in 12 weeks with $2 million of the fund's own capital per team. Batch 2 starts in San Francisco in January 2027 and ends with an invite-only Demo Day in early April 2027.",
+    "highlights": [
+      "$2M uncapped SAFE per team",
+      "5-10 companies per cohort",
+      "About 4 hours a week of commitment during remote weeks",
+      "Decision within weeks of applying"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://cyber.fund/monastery",
+    "isNew": true
+  },
+  {
+    "id": "c10-labs-nyc-ai-nexus",
+    "name": "NYC AI Nexus Core Accelerator (C10 Labs) — Spring 2027",
+    "category": "Accelerator",
+    "region": "US",
+    "country": "New York, NY, USA",
+    "focusAreas": [
+      "AI/ML",
+      "Biotech/Health",
+      "Climate/Impact",
+      "Hardware"
+    ],
+    "stage": "Pre-seed",
+    "fundingAmount": "Potential investment (not automatic); $200K+ in partner perks",
+    "equity": "1-2% advisory shares",
+    "programLength": "2.5 months",
+    "format": "In-person, office space in Manhattan",
+    "eligibility": "Early-stage applied AI ventures (individuals or teams) that have talked to potential customers and made progress on a product. Spring 2027 recruits across three themes: healthcare and biotech, climate and energy, and robotics and advanced manufacturing.",
+    "applicationDeadline": "Rolling — no deadline; cohort starts spring 2027",
+    "applicationWindow": "Spring 2027 applications open now, with rolling review and intro calls; exact program and Demo Day dates to be announced",
+    "applyLink": "https://c10labs.com/apply",
+    "website": "https://www.c10labs.com/nyc",
+    "description": "NYC AI Nexus is an applied-AI accelerator run by venture studio and fund C10 Labs in partnership with the New York City Economic Development Corporation. Its 2.5-month Core Accelerator gives teams Manhattan office space, in-house AI specialists, mentorship and a closing Demo Day.",
+    "highlights": [
+      "Backed by an NYCEDC grant",
+      "In-house AI specialists and engineering support",
+      "$200K+ in partner perks",
+      "Separate co-founder-style Build Track available"
+    ],
+    "notableAlumni": [
+      "Concipio Fertility",
+      "Skovos",
+      "PlanetAI",
+      "ConsenTerra"
+    ],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.c10labs.com/nyc",
+    "isNew": true
+  },
+  {
+    "id": "drive-capital-seed-program",
+    "name": "Drive Capital Seed Program",
+    "category": "VC Fund",
+    "region": "US",
+    "country": "Columbus, OH, USA",
+    "focusAreas": [
+      "General/Any"
+    ],
+    "stage": "Seed",
+    "fundingAmount": "$500K (from $80M allocated to the program)",
+    "equity": "Equity investment via $500K SAFE; terms not disclosed",
+    "programLength": "Not applicable (direct investment)",
+    "format": "Direct investment — pitch the firm via its website or contact details",
+    "eligibility": "Pre-seed and seed founders solving hard problems in large markets. Seed general managers are located in Austin, Atlanta, Boulder, Chicago, Columbus and Toronto, and founders elsewhere are also invited to apply.",
+    "applicationDeadline": "Rolling (no deadline published)",
+    "applicationWindow": "Open application form; no window published",
+    "applyLink": "https://form.fillout.com/t/aT3BECVJE9us",
+    "website": "https://www.drivecapital.com/seed-program",
+    "description": "The Drive Capital Seed Program writes $500K SAFEs into pre-seed and seed startups through local general managers in growing US and Canadian markets. Drive Capital manages $2.2B and says it is built to support founders from seed to IPO.",
+    "highlights": [
+      "$500K SAFE",
+      "$80M allocated to the program",
+      "Open online application",
+      "Founders outside the listed cities can apply"
+    ],
+    "notableAlumni": [
+      "Beam Benefits",
+      "Forge Biologics",
+      "Tandem"
+    ],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.drivecapital.com/seed-program",
+    "isNew": true
+  },
+  {
+    "id": "1752vc-accelerate",
+    "name": "1752 Accelerate (1752vc)",
+    "category": "Accelerator",
+    "region": "US",
+    "country": "Los Angeles, CA, USA (remote-first)",
+    "focusAreas": [
+      "General/Any"
+    ],
+    "stage": "Seed",
+    "fundingAmount": "$100,000, plus $1.3M+ in partner perks",
+    "equity": "Equity investment at a valuation cap of up to $3.5M",
+    "programLength": "12 weeks",
+    "format": "Remote, with optional in-person events",
+    "eligibility": "Early-stage startups in any industry with a product in market and some traction that are ready to invest time in growth. 10-20 startups are accepted per year.",
+    "applicationDeadline": "Rolling (no fixed start dates; begin when accepted)",
+    "applicationWindow": "Year-round",
+    "applyLink": "https://www.sparkxyz.io/applications/987",
+    "website": "https://www.1752.vc/accelerate",
+    "description": "1752 Accelerate is the flagship accelerator of venture firm 1752vc, investing $100K per startup in a three-month, remote-first program built around one company at a time. The curriculum centers on go-to-market, sales and fundraising, with access to a network of 850+ investors.",
+    "highlights": [
+      "$100K on acceptance",
+      "No relocation required",
+      "GTM and sales-focused curriculum",
+      "Weekly one-on-one office hours"
+    ],
+    "notableAlumni": [
+      "CloudGo.ai",
+      "Genloop",
+      "RxPost",
+      "Avocado Health"
+    ],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.1752.vc/accelerate",
+    "isNew": true
+  },
+  {
+    "id": "marl-accelerator",
+    "name": "MARL Accelerator — Spring 2027 (Cohort 15)",
+    "category": "Accelerator",
+    "region": "US",
+    "country": "San Francisco, CA, USA (program is online)",
+    "focusAreas": [
+      "Deep Tech",
+      "AI/ML",
+      "Enterprise",
+      "Hardware"
+    ],
+    "stage": "Pre-seed",
+    "fundingAmount": "$50K, plus up to $100K follow-on if the revenue milestone is met within six months",
+    "equity": "5% equity for $50K (SAFE); follow-on SAFE at a $2.5M valuation cap",
+    "programLength": "12 weeks",
+    "format": "Remote; no relocation to the Bay Area required",
+    "eligibility": "Technical startups building next-generation, enterprise-focused applications, with an emphasis on mobility, autonomy, robotics and logistics. Suggested commitment is 6-8 hours a week.",
+    "applicationDeadline": "March 19, 2027",
+    "applicationWindow": "Spring cohort; applications typically open about three months before the cohort starts",
+    "applyLink": "https://marlvc.com/apply-now/",
+    "website": "https://marlvc.com",
+    "description": "MARL is an early-stage accelerator fund that backs technical startups building deep tech for enterprise customers, running two online cohorts a year. The 12-week program covers customer development, sales, pilots and fundraising and ends with a Demo Day for investors.",
+    "highlights": [
+      "$50K for 5% equity",
+      "Up to $100K follow-on",
+      "Network of 100+ mentors",
+      "Weekly one-on-one mentoring"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://marlvc.com/accelerator-program/",
+    "isNew": true
+  },
+  {
+    "id": "gener8tor-north-dakota-accelerator",
+    "name": "gener8tor North Dakota Accelerator 2027",
+    "category": "Accelerator",
+    "region": "US",
+    "country": "Fargo, ND, USA",
+    "focusAreas": [
+      "General/Any"
+    ],
+    "stage": "Seed",
+    "fundingAmount": "$100,000",
+    "equity": "7.5% equity via SAFE",
+    "programLength": "12 weeks (May 3 - July 30, 2027)",
+    "format": "In-person in Fargo, ND; some mentoring is virtual",
+    "eligibility": "High-growth startups in any industry and with any business model; five companies per cohort.",
+    "applicationDeadline": "February 28, 2027",
+    "applicationWindow": "Open now for the cohort starting May 3, 2027",
+    "applyLink": "https://airtable.com/appSgGV5aIBGd3vQv/shrJm8jTXMwj5cSWE",
+    "website": "https://www.gener8tor.com/investment-accelerators/north-dakota",
+    "description": "gener8tor North Dakota is a 12-week investment accelerator in Fargo that puts $100K into each of five startups per cohort. It is industry- and business-model-agnostic and provides individual coaching, investor and mentor meetings, and a closing showcase.",
+    "highlights": [
+      "$100K for 7.5% equity",
+      "Only five companies per cohort",
+      "Any industry accepted",
+      "$1M+ in deals and perks"
+    ],
+    "notableAlumni": [
+      "Aethero",
+      "Farmented Foods",
+      "Pavewise"
+    ],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.gener8tor.com/apply",
+    "isNew": true
+  },
+  {
+    "id": "gbeta-frontier-technology",
+    "name": "gBETA Frontier Technology Accelerator — Spring 2027",
+    "category": "Accelerator",
+    "region": "US",
+    "country": "Wisconsin, USA",
+    "focusAreas": [
+      "AI/ML",
+      "Deep Tech",
+      "Hardware"
+    ],
+    "stage": "Pre-seed",
+    "fundingAmount": "No investment; $1M+ in partner deals and perks",
+    "equity": "No equity taken",
+    "programLength": "7 weeks (January 14 - March 11, 2027)",
+    "format": "Not disclosed",
+    "eligibility": "High-growth startups with roots in Wisconsin that are commercializing artificial intelligence, intelligent systems, robotics, advanced materials or sensing, energy storage or quantum computing. Up to five companies per cohort.",
+    "applicationDeadline": "December 27, 2026",
+    "applicationWindow": "Open now for the cohort starting January 14, 2027",
+    "applyLink": "https://www.gener8tor.one/gbeta/apply/a911cb1e-3a3e-42c9-b1c8-2346ae7ca136/",
+    "website": "https://www.gener8tor.com/gbeta/frontier-technology-accelerator",
+    "description": "gBETA Frontier Technology is a free seven-week accelerator run by gener8tor with the Wisconsin Technology Consortium for Wisconsin startups in AI and other frontier technologies. Teams get biweekly coaching, weekly mentor sessions and a final-week pitch to a network of 25-30 investors.",
+    "highlights": [
+      "Free, no fees and no equity",
+      "AI is an explicit target sector",
+      "Pitch to 25-30 investors",
+      "Up to five teams per cohort"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.gener8tor.com/apply; https://www.gener8tor.com/gbeta/frontier-technology-accelerator",
+    "isNew": true
+  },
+  {
+    "id": "gbeta-round-rock",
+    "name": "gBETA Round Rock — Spring 2027",
+    "category": "Accelerator",
+    "region": "US",
+    "country": "Round Rock, TX, USA",
+    "focusAreas": [
+      "General/Any"
+    ],
+    "stage": "Pre-seed",
+    "fundingAmount": "No investment; $1M+ in partner deals and perks",
+    "equity": "No equity taken",
+    "programLength": "7 weeks (April 8 - June 8, 2027)",
+    "format": "Not disclosed",
+    "eligibility": "Early-stage companies based in Greater Round Rock, Texas, that can commit to at least 85% of programming (5-7 hours a week) and are selling or ready to scale sales. Capped at five teams.",
+    "applicationDeadline": "March 14, 2027",
+    "applicationWindow": "Open now for the cohort starting April 8, 2027",
+    "applyLink": "https://www.gener8tor.one/gbeta/apply/655ffa42-cf3a-4e6b-bb5f-1e430af15368/",
+    "website": "https://www.gener8tor.com/gbeta/round-rock",
+    "description": "gBETA Round Rock is gener8tor's free seven-week accelerator for early-stage companies rooted in Greater Round Rock, Texas. Up to five companies receive individual coaching, weekly Lunch & Learns and mentor sessions designed to get them into an investment accelerator or a seed round.",
+    "highlights": [
+      "Free, no fees and no equity",
+      "Five teams per cohort",
+      "Open to a range of verticals",
+      "Investor and accelerator pitches"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.gener8tor.com/apply; https://www.gener8tor.com/gbeta/round-rock",
+    "isNew": true
+  },
+  {
+    "id": "michigan-founders-fund-pre-accelerator",
+    "name": "Michigan Founders Fund Pre-Accelerator (MFFPA) — Winter 2027",
+    "category": "Accelerator",
+    "region": "US",
+    "country": "Detroit, MI, USA",
+    "focusAreas": [
+      "General/Any"
+    ],
+    "stage": "Pre-seed",
+    "fundingAmount": "$15,000 non-dilutive grant per founder",
+    "equity": "No equity taken",
+    "programLength": "7 weeks (February 4 - April 1, 2027)",
+    "format": "Hybrid, virtual and in-person",
+    "eligibility": "Technology and tech-enabled startups led by underrepresented founders located in Detroit and Southeast Michigan.",
+    "applicationDeadline": "January 7, 2027",
+    "applicationWindow": "Open now for the cohort starting February 4, 2027",
+    "applyLink": "https://www.gener8tor.one/gbeta/apply/c6f5a332-8520-4969-a686-a34cb68a76af/",
+    "website": "https://www.gener8tor.com/mffpa",
+    "description": "MFFPA is a free, equity-free hybrid pre-accelerator from Michigan Founders Fund and gener8tor for tech founders in Detroit and Southeast Michigan. Participants receive a $15,000 grant along with coaching, mentor sessions, and investor and accelerator pitches.",
+    "highlights": [
+      "$15,000 non-dilutive grant",
+      "Free, no equity",
+      "Built-in Michigan Founders Fund mentor network",
+      "$1M+ in deals and perks"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.gener8tor.com/apply; https://www.gener8tor.com/mffpa",
+    "isNew": true
+  },
+  {
+    "id": "electrify-nevada-accelerator",
+    "name": "Electrify Nevada Accelerator (gener8tor) — Spring 2027",
+    "category": "Accelerator",
+    "region": "US",
+    "country": "Reno and Las Vegas, NV, USA",
+    "focusAreas": [
+      "Climate/Impact",
+      "Deep Tech",
+      "Hardware",
+      "AI/ML"
+    ],
+    "stage": "Stage-agnostic",
+    "fundingAmount": "No investment; $1M+ in partner perks",
+    "equity": "No equity taken",
+    "programLength": "7 weeks (March 29 - May 14, 2027)",
+    "format": "Hybrid: 2 weeks in Nevada, the rest remote",
+    "eligibility": "Startups at any stage, pre-seed through post-Series A, building in advanced energy, critical minerals, the lithium loop, physical AI or related deep tech.",
+    "applicationDeadline": "February 7, 2027 for Reno-Tahoe (Las Vegas: February 8) per gener8tor's application listing; the program page says February 28, with early review January 15",
+    "applicationWindow": "Open now for the cohorts starting March 29, 2027",
+    "applyLink": "https://www.gener8tor.com/nevada",
+    "website": "https://www.gener8tor.com/nevada",
+    "description": "Electrify Nevada is a free, equity-free gener8tor accelerator that plugs energy, critical minerals and physical AI startups into Nevada's energy ecosystem, with separate Reno-Tahoe and Las Vegas tracks. The seven-week hybrid program offers introductions to companies such as Tesla, Redwood Materials, NV Energy and Panasonic.",
+    "highlights": [
+      "$0 cost and 0% equity",
+      "Only two weeks in-state",
+      "Warm introductions to anchor companies",
+      "Physical AI is in scope"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.gener8tor.com/apply; https://www.gener8tor.com/nevada",
+    "isNew": true
+  },
+  {
+    "id": "nxtstage-customer-traction-cohort",
+    "name": "NXTSTAGE Customer Traction Cohort (NXTUS) — January 2027",
+    "category": "Accelerator",
+    "region": "US",
+    "country": "Wichita, KS, USA",
+    "focusAreas": [
+      "General/Any"
+    ],
+    "stage": "Seed",
+    "fundingAmount": "No investment",
+    "equity": "No equity taken",
+    "programLength": "About 7 weeks (January 6 - February 22, 2027)",
+    "format": "Hybrid: in-person workshops every other Wednesday plus weekly one-on-one coaching",
+    "eligibility": "Early-stage entrepreneurs in any industry with a product in market and a customer base or any level of revenue. Expect 4-6 hours a week, with a founder or lead decision maker at every coaching session.",
+    "applicationDeadline": "December 15, 2026",
+    "applicationWindow": "November 16 - December 15, 2026; cohort selected December 18, 2026",
+    "applyLink": "https://www.nxtus.io/nxtstage-customer-traction-cohort",
+    "website": "https://www.nxtus.io",
+    "description": "The Customer Traction Cohort is a free, equity-free program from Wichita startup-support organization NXTUS that helps early-stage companies sharpen product-market fit and win customers. Founders get weekly coaching using the FLEX Lean experimentation method, plus biweekly in-person workshops.",
+    "highlights": [
+      "No cost and no equity",
+      "Weekly one-on-one coaching",
+      "Any industry",
+      "92 startups have participated"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.nxtus.io/nxtstage-customer-traction-cohort",
+    "isNew": true
+  },
+  {
+    "id": "wildfire-labs-startup-studio",
+    "name": "Wildfire Labs Startup Studio",
+    "category": "Incubator",
+    "region": "US",
+    "country": "Rapid City, SD, USA",
+    "focusAreas": [
+      "AI/ML",
+      "B2B SaaS",
+      "General/Any"
+    ],
+    "stage": "Pre-idea",
+    "fundingAmount": "Selective early investment; amount not disclosed",
+    "equity": "Not disclosed",
+    "programLength": "Self-paced across three phases; no fixed length",
+    "format": "Hybrid; founders should be open to moving to or spending real time in Rapid City, SD",
+    "eligibility": "Founders with deep industry expertise and a real problem to solve who can commit full-time from the Build phase and will take part in sales and customer conversations.",
+    "applicationDeadline": "Rolling (no cohort deadlines)",
+    "applicationWindow": "Year-round; response in about one week",
+    "applyLink": "https://www.wildfirelabs.io/Apply.html",
+    "website": "https://www.wildfirelabs.io",
+    "description": "Wildfire Labs is a Rapid City startup studio that pairs industry experts with an AI-first build team to turn ideas into software or physical products. Companies move through customer discovery, build and go-to-market phases at their own pace rather than in cohorts.",
+    "highlights": [
+      "Embedded AI-first engineers and designers",
+      "Version 1 scoped to ship in 8-12 weeks",
+      "Go-to-market support run alongside founders",
+      "24/7 workspace in Rapid City"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.wildfirelabs.io/Program.html",
+    "isNew": true
+  },
+  {
+    "id": "sf-startup-labs",
+    "name": "SF Startup Labs — Spring 2027",
+    "category": "Accelerator",
+    "region": "US",
+    "country": "San Francisco, CA, USA",
+    "focusAreas": [
+      "General/Any"
+    ],
+    "stage": "Pre-seed",
+    "fundingAmount": "No investment; program costs $2,900 per team (flights and accommodation not included)",
+    "equity": "No equity taken",
+    "programLength": "3 weeks (April 5-23, 2027)",
+    "format": "Hybrid: 2 weeks online, 1 week in person in San Francisco",
+    "eligibility": "Committed founding teams with a working MVP or validated prototype, early traction or a clear path to it, and plans for a US raise or launch. Not for idea-stage founders; content leans toward founders entering the US market.",
+    "applicationDeadline": "Rolling (starts April 2027)",
+    "applicationWindow": "Spring 2027 applications open now; short form followed by a 20-minute interview",
+    "applyLink": "https://www.sfstartuplabs.com/apply",
+    "website": "https://www.sfstartuplabs.com",
+    "description": "SF Startup Labs is a paid, equity-free three-week sprint that prepares early-stage founders to raise in Silicon Valley. Two weeks of online workshops and pitch panels lead into a week of investor meetings, demo events and company visits in San Francisco.",
+    "highlights": [
+      "No equity taken",
+      "$2,900 fee covers the whole team",
+      "One-on-one mentoring and investor panels",
+      "Legal and visa guidance included"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.sfstartuplabs.com",
+    "isNew": true
+  },
+  {
+    "id": "forgeup-ventures",
+    "name": "ForgeUp Growth Program (ForgeUp Ventures)",
+    "category": "Accelerator",
+    "region": "US",
+    "country": "USA (nationwide)",
+    "focusAreas": [
+      "AI/ML",
+      "Deep Tech",
+      "B2B SaaS",
+      "Consumer"
+    ],
+    "stage": "Seed",
+    "fundingAmount": "Not disclosed",
+    "equity": "Not disclosed",
+    "programLength": "Not disclosed",
+    "format": "Not disclosed",
+    "eligibility": "Post-traction, pre-scale startups with an AI, ML or advanced-tech core, real users and some funding already secured (from investors or early revenue); B2B, B2C or dual-market.",
+    "applicationDeadline": "Rolling (no deadline published; not run in cohorts)",
+    "applicationWindow": "Open; no window published",
+    "applyLink": "https://form.asana.com/?k=cBi2MN83P-StiyCH2EDEbA&d=1212396700107603",
+    "website": "https://forgeup.vc",
+    "description": "ForgeUp is a growth program for already-funded AI and advanced-tech startups that need help scaling rather than validating. Domain experts work with each company on sales, marketing, product, IP and corporate legal, coordinated by a chief of staff.",
+    "highlights": [
+      "Built for post-seed AI startups",
+      "Five expert-led disciplines",
+      "Tailored plan instead of a cohort curriculum",
+      "Chief of staff support"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://forgeup.vc",
+    "isNew": true
+  },
+  {
+    "id": "hae-accelerator",
+    "name": "Harvard Alumni Entrepreneurs (HAE) Accelerator — 2027",
+    "category": "Accelerator",
+    "region": "Global",
+    "country": "Global (remote; US startups eligible)",
+    "focusAreas": [
+      "General/Any"
+    ],
+    "stage": "Seed",
+    "fundingAmount": "No direct investment; the top Demo Day team advances to the Startup World Cup Regional, a path to a $1M investment prize",
+    "equity": "No equity taken",
+    "programLength": "11 weeks (March - May 12, 2027)",
+    "format": "Remote",
+    "eligibility": "Incorporated companies or LLCs with a product, prototype or MVP and at least one Harvard alum founder or co-founder. Alumni founders must be HAE members ($99/year), and 2-4 team members including the CEO take part.",
+    "applicationDeadline": "December 16, 2026 (11:59 p.m. ET)",
+    "applicationWindow": "October 21 - December 16, 2026; interviews in January, cohort announced in February 2027",
+    "applyLink": "https://www.harvardae.org/programs/accelerator/apply",
+    "website": "https://www.harvardae.org/programs/accelerator",
+    "description": "The HAE Accelerator, powered by Pegasus Tech Ventures, is a free, virtual and equity-free program for startups with a Harvard alum on the founding team. Each company is matched with two lead mentors over 11 weeks and presents at a Demo Day on May 12, 2027.",
+    "highlights": [
+      "No program fee and no equity",
+      "Two dedicated lead mentors per startup",
+      "Any industry and location",
+      "57 companies across five cohorts have raised $150M+"
+    ],
+    "notableAlumni": [
+      "IAMBIC",
+      "Autonomo Technologies",
+      "YeneHealth",
+      "PhysaFlow"
+    ],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.harvardae.org/programs/accelerator/apply",
+    "isNew": true
+  },
+  {
+    "id": "ideafunding-2027",
+    "name": "IdeaFunding 2027 Pitch Competition (TENWEST / Startup Tucson)",
+    "category": "Competition",
+    "region": "US",
+    "country": "Tucson, AZ, USA",
+    "focusAreas": [
+      "General/Any",
+      "AI/ML",
+      "Deep Tech"
+    ],
+    "stage": "Pre-seed",
+    "fundingAmount": "$50,000+ in non-dilutive prizes, including $10,000 Catalyst and Vision Awards; every Showcase company gets at least $1,000",
+    "equity": "No equity taken",
+    "programLength": "February 18 to April 2, 2027 (Founders Day, Track Finals, Showcase)",
+    "format": "Hybrid — Founders Day can be attended virtually; Showcase is in person in Tucson",
+    "eligibility": "Primarily Arizona-based companies (or 51% of the founding team in Arizona 51% of the year). Tech & Science track: 10 or fewer full-time employees, up to $1M trailing revenue, up to $500K private capital and $1M total funding; no legal entity needed to apply.",
+    "applicationDeadline": "January 19, 2027 (11:59 PM Arizona time)",
+    "applicationWindow": "Open now through January 19, 2027",
+    "applyLink": "https://www.surveymonkey.com/r/IF27TechTrack",
+    "website": "https://tenwest.com/ideafunding",
+    "description": "IdeaFunding is an Arizona pitch competition run by Startup Tucson with the University of Arizona Center for Innovation. Selected startups go through Founders Day and Track Finals before pitching for cash at the April 2, 2027 Showcase.",
+    "highlights": [
+      "$50,000+ in non-dilutive cash",
+      "Catalyst and Vision Awards add one year of UACI incubation",
+      "At least $1,000 for every Showcase company",
+      "No legal entity required to apply"
+    ],
+    "notableAlumni": [
+      "Carbeniumtec",
+      "Intelligent Clinical Systems",
+      "Legion Platforms"
+    ],
+    "lastVerified": "2026-12-11",
+    "source": "https://tenwest.com/ideafunding",
+    "isNew": true
+  },
+  {
+    "id": "cal-poly-angelcon-2027",
+    "name": "Cal Poly AngelCon 2027 (CIE SBDC)",
+    "category": "Competition",
+    "region": "US",
+    "country": "San Luis Obispo, CA, USA",
+    "focusAreas": [
+      "General/Any"
+    ],
+    "stage": "Pre-seed",
+    "fundingAmount": "$100,000+ equity investment for the winner",
+    "equity": "Equity investment; terms not disclosed",
+    "programLength": "January 23 to May 13, 2027 (semifinalists, finalists, live event)",
+    "format": "In-person — live finale in San Luis Obispo, CA",
+    "eligibility": "Startups based in Central California or affiliated with the Cal Poly CIE Incubator or SBDC, at proof-of-concept, MVP or early-revenue stage.",
+    "applicationDeadline": "January 17, 2027 (11:59 PM)",
+    "applicationWindow": "December 1, 2026 to January 17, 2027",
+    "applyLink": "https://sbdc.calpoly.edu/angelcon/",
+    "website": "https://sbdc.calpoly.edu/angelcon/",
+    "description": "AngelCon is an angel-backed pitch competition run by the Cal Poly Center for Innovation & Entrepreneurship SBDC. Twelve semifinalists are cut to six finalists who pitch live on May 13, 2027 for an investment of $100,000 or more.",
+    "highlights": [
+      "$100,000+ investment",
+      "$100 non-refundable fee includes event ticket and Pitch Prep",
+      "12 semifinalists, 6 finalists"
+    ],
+    "notableAlumni": [
+      "happycampr",
+      "GreenSight Technologies",
+      "Nexstera Tech",
+      "Tallyfor"
+    ],
+    "lastVerified": "2026-12-11",
+    "source": "https://sbdc.calpoly.edu/angelcon/",
+    "isNew": true
+  },
+  {
+    "id": "flywheel-investment-conference-2027",
+    "name": "Flywheel Investment Conference 2027 Pitch Competition",
+    "category": "Competition",
+    "region": "US",
+    "country": "Wenatchee, WA, USA",
+    "focusAreas": [
+      "General/Any"
+    ],
+    "stage": "Seed",
+    "fundingAmount": "$150,000+ investment, plus a $50,000 relocation offer and a $5,000 cash prize",
+    "equity": "Equity investment from the conference fund; terms not disclosed",
+    "programLength": "May 19-21, 2027 conference, with screening beforehand",
+    "format": "In-person — conference in Wenatchee, WA",
+    "eligibility": "Venture-scale startups with a connection to Washington state (companies aligned with the region's industries are also welcomed) that have raised under $2M excluding grants.",
+    "applicationDeadline": "January 31, 2027 (11:59 PM)",
+    "applicationWindow": "Open now through January 31, 2027",
+    "applyLink": "https://www.flywheelconference.com/apply",
+    "website": "https://www.flywheelconference.com/",
+    "description": "The Flywheel Investment Conference runs an angel-fund pitch competition in Wenatchee, Washington. Finalists pitch in person in May 2027 for an investment of $150,000 or more.",
+    "highlights": [
+      "$150,000+ investment",
+      "Free to apply",
+      "$1.9M awarded since 2018",
+      "64 finalists from 507 applications to date"
+    ],
+    "notableAlumni": [
+      "Optimly"
+    ],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.flywheelconference.com/apply",
+    "isNew": true
+  },
+  {
+    "id": "seattle-angel-conference-sac31",
+    "name": "Seattle Angel Conference 31 (SAC31)",
+    "category": "Competition",
+    "region": "US",
+    "country": "Seattle, WA, USA",
+    "focusAreas": [
+      "General/Any"
+    ],
+    "stage": "Pre-seed",
+    "fundingAmount": "$100,000 to $200,000 investment for the winner",
+    "equity": "Equity investment; terms not disclosed",
+    "programLength": "About 12 weeks",
+    "format": "Hybrid — mostly virtual evening sessions with a public Final Demo Day",
+    "eligibility": "Startups of all types seeking angel funding at pre-seed or seed stage; a complete Gust profile and a $100 non-refundable fee are required.",
+    "applicationDeadline": "Not disclosed (applications open)",
+    "applicationWindow": "Open now; program starts in early 2027",
+    "applyLink": "https://gust.com/organizations/seattle-angel-conference/public_profile",
+    "website": "https://seattleangelconference.com/",
+    "description": "Seattle Angel Conference is a roughly 12-week program in which angel investors narrow a field of startups through 1-, 3- and 10-minute pitch rounds. Six finalists go through due diligence and pitch at a public demo day, and one receives the pooled investment.",
+    "highlights": [
+      "$100,000-$200,000 investment for one winner",
+      "Feedback from angels at every round",
+      "Mentor review of the Gust profile for early registrants",
+      "Run for more than a decade"
+    ],
+    "notableAlumni": [
+      "TomboyX",
+      "ESS",
+      "Curi Bio",
+      "Latchel"
+    ],
+    "lastVerified": "2026-12-11",
+    "source": "https://seattleangelconference.com/startup-information/",
+    "isNew": true
+  },
+  {
+    "id": "south-summit-madrid-2027",
+    "name": "South Summit Madrid 2027 Startup Competition",
+    "category": "Competition",
+    "region": "Global",
+    "country": "Global (Madrid, Spain finals; US startups eligible)",
+    "focusAreas": [
+      "General/Any",
+      "AI/ML",
+      "Enterprise",
+      "EdTech",
+      "Climate/Impact"
+    ],
+    "stage": "Stage-agnostic",
+    "fundingAmount": "No cash prize stated; finalists receive exposure, 1:1 investor meetings and two free tickets",
+    "equity": "No equity taken",
+    "programLength": "Selection February to April 2027; event June 2-4, 2027",
+    "format": "In-person — 100 finalists pitch live in Madrid in English",
+    "eligibility": "Legally incorporated startups from any country, industry or stage. Travel is self-funded.",
+    "applicationDeadline": "January 31, 2027",
+    "applicationWindow": "Open now through January 31, 2027",
+    "applyLink": "https://www.competition.southsummit.io/access?redirect=/south_summit__madrid_2027/my-projects",
+    "website": "https://www.southsummit.io/startup-competition/",
+    "description": "South Summit's free global competition picks 100 finalists to pitch to investors and corporates at its Madrid event in June 2027. Verticals include Applied AI & Enterprise Software and AI Agents & Automation.",
+    "highlights": [
+      "Free to enter",
+      "About 400 preselected and 100 finalists",
+      "Dedicated AI agents and enterprise software verticals",
+      "1:1 meetings with investors"
+    ],
+    "notableAlumni": [
+      "Factorial",
+      "PLD Space",
+      "Multiverse Computing",
+      "iwoca",
+      "Submer"
+    ],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.southsummit.io/startup-competition/",
+    "isNew": true
+  },
+  {
+    "id": "sushi-tech-challenge-2027",
+    "name": "SusHi Tech Challenge 2027 (Tokyo Metropolitan Government)",
+    "category": "Competition",
+    "region": "Global",
+    "country": "Global (Tokyo, Japan finals; US startups eligible)",
+    "focusAreas": [
+      "AI/ML",
+      "Climate/Impact",
+      "General/Any"
+    ],
+    "stage": "Stage-agnostic",
+    "fundingAmount": "JPY 10 million grand prize; 20 semifinalists get the JPY 300,000 booth fee waived",
+    "equity": "No equity taken",
+    "programLength": "Semifinal May 20 and final May 21, 2027",
+    "format": "In-person — semifinalists must exhibit all three days in Tokyo",
+    "eligibility": "Startups with an existing product or service built on new technology or a new business model, aligned with realizing sustainable cities through high technology. Must pitch in English and attend in person; no country restriction stated.",
+    "applicationDeadline": "December 18, 2026 (5:00 PM Japan time)",
+    "applicationWindow": "October 2 to December 18, 2026",
+    "applyLink": "https://sushitech-startup.metro.tokyo.lg.jp/en/recruiting-pitch",
+    "website": "https://sushitech-startup.metro.tokyo.lg.jp/en/",
+    "description": "SusHi Tech Challenge is the global startup pitch contest of the SusHi Tech Tokyo conference. Twenty semifinalists pitch at Tokyo Big Sight in May 2027 for a JPY 10 million grand prize.",
+    "highlights": [
+      "JPY 10 million grand prize",
+      "Free booth for 20 semifinalists",
+      "800+ startups worldwide applied last year",
+      "AI is a 2027 theme"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://sushitech-startup.metro.tokyo.lg.jp/en/recruiting-pitch",
+    "isNew": true
+  },
+  {
+    "id": "entrepreneurship-world-cup",
+    "name": "Entrepreneurship World Cup (EWC)",
+    "category": "Competition",
+    "region": "Global",
+    "country": "Global (Riyadh, Saudi Arabia finals; US startups eligible)",
+    "focusAreas": [
+      "General/Any",
+      "AI/ML"
+    ],
+    "stage": "Stage-agnostic",
+    "fundingAmount": "$1,000,000 in cash across 12 winners: Early Stage $200K/$150K/$90K/$50K, Growth $160K/$100K, Idea $30K/$20K, and four $50K AI sub-track prizes",
+    "equity": "No equity taken",
+    "programLength": "Selection July 2027; virtual bootcamp August 2027; finals November 2027",
+    "format": "Hybrid — virtual bootcamp for the top 250, then in-person finals in Riyadh for the top 100",
+    "eligibility": "Founders 18+ from any country not under international trade sanctions. Idea track needs no revenue; Early track needs a registered entity with a working product and early users or under $1M annual revenue; Growth track needs over $1M revenue or significant traction. One submission per startup, in English.",
+    "applicationDeadline": "May 31, 2027",
+    "applicationWindow": "Open now through May 31, 2027",
+    "applyLink": "https://entrepreneurshipworldcup.com/apply-form/",
+    "website": "https://entrepreneurshipworldcup.com/",
+    "description": "The Entrepreneurship World Cup is a global pitch competition with Idea, Early Stage, Growth and AI tracks. The top 100 startups travel to Riyadh to compete for $1 million in equity-free cash.",
+    "highlights": [
+      "$1M equity-free prize pool",
+      "AI Infrastructure & Platforms sub-track prize of $50,000",
+      "All-expenses-paid trip to Riyadh for finalists",
+      "Mentorship and investor networking for all 100 finalists"
+    ],
+    "notableAlumni": [
+      "DeafTawk",
+      "Synergotron",
+      "Govrn"
+    ],
+    "lastVerified": "2026-12-11",
+    "source": "https://entrepreneurshipworldcup.com/",
+    "isNew": true
+  },
+  {
+    "id": "create-ai-agents-championship-dubai",
+    "name": "Create AI Agents Championship (Dubai Chamber of Digital Economy)",
+    "category": "Competition",
+    "region": "Global",
+    "country": "Global (Dubai, UAE final; US startups eligible)",
+    "focusAreas": [
+      "AI/ML",
+      "B2B SaaS",
+      "Enterprise"
+    ],
+    "stage": "Pre-seed",
+    "fundingAmount": "USD 150,000 grant to each of four category winners; USD 750,000 total pool",
+    "equity": "No equity taken",
+    "programLength": "Semi-finals March 2027; Grand Final first week of May 2027",
+    "format": "Hybrid — online submission with a Grand Final in Dubai",
+    "eligibility": "Individuals and teams of up to six worldwide with an AI agent at idea, prototype or early-MVP stage (not a fully commercialized product). Existing businesses may enter a new agent; the page also mentions international startups interested in expanding into the region.",
+    "applicationDeadline": "January 2027 — exact day not published",
+    "applicationWindow": "October 7, 2026 to January 2027",
+    "applyLink": "https://www.dubaichamberdigital.com/en/create-ai-agents",
+    "website": "https://www.dubaichamberdigital.com/en/create-ai-agents",
+    "description": "This free global championship awards grants to early-stage AI agents in Societal, Personal, Business and Youth categories. Finalists compete in Dubai in May 2027.",
+    "highlights": [
+      "USD 150,000 grant per category winner",
+      "Business and Personal agent categories",
+      "Free to enter",
+      "Idea-stage entries accepted"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.dubaichamberdigital.com/en/create-ai-agents",
+    "isNew": true
+  },
+  {
+    "id": "consensus-pitchfest-2027",
+    "name": "Consensus VentureFuel PitchFest (Consensus Miami 2027)",
+    "category": "Competition",
+    "region": "US",
+    "country": "Miami, FL, USA",
+    "focusAreas": [
+      "Fintech",
+      "Web3/Crypto",
+      "AI/ML"
+    ],
+    "stage": "Seed",
+    "fundingAmount": "$25,000 for the winner and $5,000 for the fan favorite",
+    "equity": "Not disclosed",
+    "programLength": "May 4-6, 2027",
+    "format": "In-person — eight semifinalists pitch live in Miami",
+    "eligibility": "Startups under five years old with less than $5M in funding, in areas including AI and agentic finance, stablecoins and payments, tokenization and trust infrastructure. Must register as a Consensus startup (paid pass package).",
+    "applicationDeadline": "April 2, 2027",
+    "applicationWindow": "Open now through April 2, 2027",
+    "applyLink": "https://consensus.coindesk.com/pitchfest",
+    "website": "https://consensus.coindesk.com/pitchfest",
+    "description": "PitchFest is the startup competition at CoinDesk's Consensus conference. Eight semifinalists, announced April 12, pitch live in Miami in May 2027.",
+    "highlights": [
+      "$25,000 top prize",
+      "AI and agentic finance is a listed focus",
+      "No pitch application fee, but a conference package is required"
+    ],
+    "notableAlumni": [
+      "Coinbax",
+      "TransCrypts"
+    ],
+    "lastVerified": "2026-12-11",
+    "source": "https://consensus.coindesk.com/pitchfest",
+    "isNew": true
+  },
+  {
+    "id": "ut-dallas-draper-pitch-community-track",
+    "name": "UT Dallas Draper Pitch Competition: DFW Community Track",
+    "category": "Competition",
+    "region": "US",
+    "country": "Richardson, TX, USA",
+    "focusAreas": [
+      "General/Any"
+    ],
+    "stage": "Pre-seed",
+    "fundingAmount": "$20,000 / $10,000 / $5,000 in the DFW Community Track (total competition pool $175,000)",
+    "equity": "Not disclosed",
+    "programLength": "February 15 to March 29, 2027",
+    "format": "In-person — rounds held at UT Dallas",
+    "eligibility": "Any early-stage or revenue-generating venture based in Dallas-Fort Worth (a revenue limit applies), entered by a founder, co-founder or shareholder. Current UT Dallas students use a different track. A 90-second video is required.",
+    "applicationDeadline": "February 1, 2027 (11:59 PM)",
+    "applicationWindow": "October 15, 2026 to February 1, 2027",
+    "applyLink": "https://utdallas.startuptree.org/competitions",
+    "website": "https://innovation.utdallas.edu/draper-pitch-competition/",
+    "description": "UT Dallas runs this pitch competition with a track open to outside founders based in the Dallas-Fort Worth area. Twenty-four entrants advance to preliminaries, with the finale on March 29, 2027.",
+    "highlights": [
+      "Community track open to non-students",
+      "$20,000 first prize in the track",
+      "24 entrants advance from a 90-second video"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://innovation.utdallas.edu/draper-pitch-competition/",
+    "isNew": true
+  },
+  {
+    "id": "hcc-business-plan-competition-2027",
+    "name": "HCC Business Plan Competition 2027 (Houston City College)",
+    "category": "Competition",
+    "region": "US",
+    "country": "Houston, TX, USA",
+    "focusAreas": [
+      "General/Any"
+    ],
+    "stage": "Pre-idea",
+    "fundingAmount": "Seed money for the top five teams ($27,000 in cash and about $118,000 in-kind last year)",
+    "equity": "Not disclosed",
+    "programLength": "Six trainings from late February to early June 2027",
+    "format": "Hybrid — in-person and online training sessions in Houston",
+    "eligibility": "Proposed, startup and existing businesses, with teams of one to five. A free financial workshop is a prerequisite, plus a class for proposed and startup entrants; one team member must attend all six sessions, some on site in Houston. Location requirement not stated.",
+    "applicationDeadline": "January 25, 2027",
+    "applicationWindow": "January 4 to January 25, 2027",
+    "applyLink": "https://hccbpc.smapply.io/",
+    "website": "https://www.hccs.edu/community--partners/entrepreneurial-initiatives/center-for-entrepreneurship---northwest/business-plan-competition/",
+    "description": "Houston City College's free community competition combines business plan training and advising with a final pitch. The top five teams share seed money, with in-kind prizes on top.",
+    "highlights": [
+      "Open to community founders, not only students",
+      "Six training sessions",
+      "$27,000 in seed money awarded last year"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.hccs.edu/community--partners/entrepreneurial-initiatives/center-for-entrepreneurship---northwest/business-plan-competition/",
+    "isNew": true
+  },
+  {
+    "id": "bees-iii-pitch-competition",
+    "name": "BEES III Pitch Competition (Boulé Economic Empowerment Summit)",
+    "category": "Competition",
+    "region": "US",
+    "country": "Chicago, IL, USA",
+    "focusAreas": [
+      "Deep Tech",
+      "AI/ML",
+      "General/Any"
+    ],
+    "stage": "Seed",
+    "fundingAmount": "$20,000 total: $6,000 / $4,500 / $3,500 and $2,000 each for 4th to 6th (stipends included)",
+    "equity": "Not disclosed",
+    "programLength": "Live pitch on April 17, 2027",
+    "format": "In-person — Marriott Marquis Chicago",
+    "eligibility": "STEM-forward startups whose founder graduated from an accredited university in the last 10 years (Track I for HBCU graduates, Track II for others). Must have raised some dilutive or non-dilutive funding and have prior competition or accelerator experience.",
+    "applicationDeadline": "December 18, 2026 (11:59 PM EST)",
+    "applicationWindow": "Open now through December 18, 2026",
+    "applyLink": "https://www.jotform.com/262776156938170",
+    "website": "https://www.jotform.com/262776156938170",
+    "description": "The pitch competition is part of the Boulé Economic Empowerment Summit hosted by Sigma Pi Phi Fraternity. Six finalists pitch in Chicago on April 17, 2027 and all six receive money.",
+    "highlights": [
+      "All six finalists are paid",
+      "$2,000 stipend per finalist",
+      "Separate HBCU and non-HBCU tracks"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.jotform.com/262776156938170",
+    "isNew": true
+  },
+  {
+    "id": "codegeist-2026-atlassian",
+    "name": "Codegeist 2026 (Atlassian Forge Hackathon)",
+    "category": "Competition",
+    "region": "Global",
+    "country": "Global (remote; US startups eligible)",
+    "focusAreas": [
+      "AI/ML",
+      "B2B SaaS",
+      "Enterprise"
+    ],
+    "stage": "Stage-agnostic",
+    "fundingAmount": "$120,000 in cash: three each of $15,000, $8,000 and $5,000, plus 24 bonus prizes of $1,500",
+    "equity": "No equity taken",
+    "programLength": "October 27 to December 22, 2026",
+    "format": "Remote — online hackathon on Devpost",
+    "eligibility": "Individuals, teams and organizations of legal age; some countries are excluded. Entries must be built on Atlassian Forge.",
+    "applicationDeadline": "December 22, 2026 (12:00 PM PST)",
+    "applicationWindow": "October 27 to December 22, 2026",
+    "applyLink": "https://codegeist2026.devpost.com/",
+    "website": "https://codegeist2026.devpost.com/",
+    "description": "Codegeist is Atlassian's hackathon for apps built on its Forge platform. The 2026 edition offers $120,000 in cash for productivity and AI apps that extend Atlassian products.",
+    "highlights": [
+      "$120,000 cash pool",
+      "33 cash prizes",
+      "Companies can enter",
+      "Good fit for productivity software"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://codegeist2026.devpost.com/",
+    "isNew": true
+  },
+  {
+    "id": "twilio-voice-ai-hackathon",
+    "name": "Twilio Voice AI Hackathon",
+    "category": "Competition",
+    "region": "Global",
+    "country": "Global (remote; US startups eligible)",
+    "focusAreas": [
+      "AI/ML",
+      "B2B SaaS"
+    ],
+    "stage": "Stage-agnostic",
+    "fundingAmount": "$30,000 in cash: $7,500 and $3,000 in each of two tracks, plus six $1,500 prizes",
+    "equity": "No equity taken",
+    "programLength": "December 1, 2026 to January 25, 2027",
+    "format": "Remote — online hackathon on Devpost",
+    "eligibility": "Individuals, teams and organizations; standard country exclusions apply.",
+    "applicationDeadline": "January 25, 2027 (5:00 PM PST)",
+    "applicationWindow": "December 1, 2026 to January 25, 2027",
+    "applyLink": "https://twilio.devpost.com/",
+    "website": "https://twilio.devpost.com/",
+    "description": "Twilio's online hackathon awards cash for voice AI projects across two tracks. Winners are announced on February 19, 2027.",
+    "highlights": [
+      "$30,000 cash pool",
+      "Two tracks with $7,500 first prizes",
+      "Organizations can enter"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://twilio.devpost.com/",
+    "isNew": true
+  },
+  {
+    "id": "pico-space-program-build-with-ai",
+    "name": "Build with AI: PICO Space Program",
+    "category": "Competition",
+    "region": "Global",
+    "country": "Global (remote; US startups eligible)",
+    "focusAreas": [
+      "AI/ML",
+      "Gaming/Media",
+      "Consumer"
+    ],
+    "stage": "Stage-agnostic",
+    "fundingAmount": "$51,000 in cash (top prize $10,000) plus $100,000 in perks",
+    "equity": "No equity taken",
+    "programLength": "November 18, 2026 to February 2027",
+    "format": "Hybrid — online build with a finale in San Jose, CA in February 2027 (travel covered for one person per finalist)",
+    "eligibility": "Ages 18+ in the US and most other countries; organizations are eligible. No headset is needed.",
+    "applicationDeadline": "February 1, 2027 (12:00 PM PST)",
+    "applicationWindow": "November 18, 2026 to February 1, 2027",
+    "applyLink": "https://pico-space-program.devpost.com/",
+    "website": "https://pico-space-program.devpost.com/",
+    "description": "PICO's hackathon asks builders to create spatial apps with AI tools for its headset platform. Finalists present in San Jose, California in February 2027.",
+    "highlights": [
+      "$10,000 top cash prize",
+      "$100,000 in perks",
+      "Finalist travel covered",
+      "No headset required"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://pico-space-program.devpost.com/",
+    "isNew": true
+  },
+  {
+    "id": "physical-engineerings-last-exam",
+    "name": "Physical-Engineering's Last Exam Agent Harness Competition (Google / Kaggle)",
+    "category": "Competition",
+    "region": "Global",
+    "country": "Global (remote; US startups eligible)",
+    "focusAreas": [
+      "AI/ML",
+      "Deep Tech"
+    ],
+    "stage": "Stage-agnostic",
+    "fundingAmount": "$400,000: $250,000 / $100,000 / $50,000",
+    "equity": "Not disclosed",
+    "programLength": "November 9, 2026 to January 5, 2027",
+    "format": "Remote — submissions through Kaggle",
+    "eligibility": "Not disclosed on the competition page; see the Kaggle rules before entering.",
+    "applicationDeadline": "January 5, 2027",
+    "applicationWindow": "November 9, 2026 to January 5, 2027",
+    "applyLink": "https://www.kaggle.com/competitions/physical-engineerings-last-exam",
+    "website": "https://www.ple-bench.com/competition",
+    "description": "Entrants build an AI agent harness that solves hard physical-engineering tasks. Submissions are scored on 56 hidden tasks, with 29 public tasks for development.",
+    "highlights": [
+      "$250,000 first prize",
+      "Starter template provided",
+      "56 hidden and 29 public tasks"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.ple-bench.com/competition",
+    "isNew": true
+  },
+  {
+    "id": "open-agentic-web-challenge",
+    "name": "Open Agentic Web Challenge (Cognizant, MIT NANDA, Mozilla, AWS)",
+    "category": "Competition",
+    "region": "Global",
+    "country": "Global (remote; US startups eligible)",
+    "focusAreas": [
+      "AI/ML"
+    ],
+    "stage": "Stage-agnostic",
+    "fundingAmount": "$10,000 in cash",
+    "equity": "No equity taken",
+    "programLength": "November 11, 2026 to January 11, 2027",
+    "format": "Remote — online hackathon on Devpost",
+    "eligibility": "Individuals, teams and organizations of legal age, with standard country exclusions. Output must be open source.",
+    "applicationDeadline": "January 11, 2027 (8:00 AM PST)",
+    "applicationWindow": "November 11, 2026 to January 11, 2027",
+    "applyLink": "https://cognizant-agenticweb.devpost.com/",
+    "website": "https://cognizant-agenticweb.devpost.com/",
+    "description": "This online challenge rewards open-source projects for an open web of interoperating AI agents. It is backed by Cognizant with MIT NANDA, Mozilla and AWS.",
+    "highlights": [
+      "$10,000 cash",
+      "Focused on AI agents",
+      "Open-source output required"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://cognizant-agenticweb.devpost.com/",
+    "isNew": true
+  },
+  {
+    "id": "global-startup-awards-edition-12",
+    "name": "Global Startup Awards: Edition 12",
+    "category": "Competition",
+    "region": "Global",
+    "country": "Global (remote; US startups eligible)",
+    "focusAreas": [
+      "General/Any",
+      "AI/ML"
+    ],
+    "stage": "Stage-agnostic",
+    "fundingAmount": "No cash prize stated; recognition and winner benefits",
+    "equity": "No equity taken",
+    "programLength": "Regional rounds followed by a global final; dates not disclosed",
+    "format": "Hybrid — online application; event details not disclosed",
+    "eligibility": "Startups from participating countries; the awards cover 161 countries across 19 regions, including North America.",
+    "applicationDeadline": "Not disclosed (applications open)",
+    "applicationWindow": "Open now; end date not published",
+    "applyLink": "https://competition-system.globalstartupawards.com/",
+    "website": "https://www.globalstartupawards.com/",
+    "description": "Global Startup Awards is a free annual awards program with regional and global winners. Categories include Best AI-First Startup and Best Newcomer.",
+    "highlights": [
+      "Free to apply",
+      "Best AI-First Startup category",
+      "161 countries and 19 regions"
+    ],
+    "notableAlumni": [
+      "Pleo",
+      "Eratani"
+    ],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.globalstartupawards.com/competition",
+    "isNew": true
+  },
+  {
+    "id": "global-startup-pitch-2027-wit-phocuswright",
+    "name": "The Global Startup Pitch 2027 (WiT / Phocuswright)",
+    "category": "Competition",
+    "region": "Global",
+    "country": "Global (London, UK finals; US startups eligible)",
+    "focusAreas": [
+      "General/Any",
+      "AI/ML",
+      "Consumer"
+    ],
+    "stage": "Stage-agnostic",
+    "fundingAmount": "No cash prize; showcases, editorial coverage and one Phocuswright Europe registration",
+    "equity": "No equity taken",
+    "programLength": "Finals on May 24, 2027",
+    "format": "Hybrid — live finals in London, with a separately judged video pitch option",
+    "eligibility": "Travel and hospitality startups, plus non-travel tech with a travel application. Seedup: under 3 years old and up to $5M raised; Scaleup: 3 to 8 years old and up to $10M raised. North America is an entry region.",
+    "applicationDeadline": "February 28, 2027",
+    "applicationWindow": "Open now through February 28, 2027",
+    "applyLink": "https://www.witevents.com/globalstartuppitch/",
+    "website": "https://www.witevents.com/globalstartuppitch/",
+    "description": "WiT and Phocuswright run this free pitch competition for startups with a travel use case. Finalists pitch in London in May 2027.",
+    "highlights": [
+      "Free to enter",
+      "Non-travel tech with a travel application welcome",
+      "Separate Seedup and Scaleup categories"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.witevents.com/globalstartuppitch/",
+    "isNew": true
+  },
+  {
+    "id": "teamworthy-founder-fellowship",
+    "name": "Teamworthy Ventures Founder Fellowship",
+    "category": "Fellowship",
+    "region": "US",
+    "country": "New York, NY, USA",
+    "focusAreas": [
+      "General/Any",
+      "AI/ML",
+      "B2B SaaS",
+      "Enterprise"
+    ],
+    "stage": "Pre-seed",
+    "fundingAmount": "Typically $50,000-$100,000 initial investment, plus $100,000+ in tool credits and discounts",
+    "equity": "Post-money SAFE with a cap; cap not disclosed",
+    "programLength": "12 weeks (spring 2027 cohort: March-May 2027)",
+    "format": "Hybrid — weekly Zoom sessions and virtual office hours; in-person kickoff in New York City and Founder Forum in Nashville",
+    "eligibility": "US-based pre-seed and seed-stage entrepreneurs; solo founders or cofounder teams with a deck and demo to walk through",
+    "applicationDeadline": "Not disclosed (applications open)",
+    "applicationWindow": "Two cohorts a year (spring and fall); interviews to final decision can be completed in under a week",
+    "applyLink": "https://n6b3e5u29vt.typeform.com/to/oEbSecB7",
+    "website": "https://www.teamworthy.com/founder-fellowship",
+    "description": "A 12-week program from Teamworthy Ventures giving US pre-seed and seed founders funding, 1:1 mentoring, customer development and recruiting support. The spring 2027 cohort kicks off on March 10 in New York City and holds its Founder Forum on May 25 in Nashville.",
+    "highlights": [
+      "Typically $50K-$100K on a capped post-money SAFE",
+      "$100K+ in credits and discounts, including Anthropic and AWS",
+      "Weekly partner office hours and founder speaker sessions",
+      "Forward-deployed recruiter for early hires",
+      "50+ entrepreneurial teams backed"
+    ],
+    "notableAlumni": [
+      "Goliath Data",
+      "GrowthFactor",
+      "ProSights",
+      "Noteefy",
+      "Monumental Labs"
+    ],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.teamworthy.com/founder-fellowship",
+    "isNew": true
+  },
+  {
+    "id": "iterative-sf-fellowship",
+    "name": "Iterative SF Fellowship (March 2027)",
+    "category": "Fellowship",
+    "region": "Global",
+    "country": "San Francisco, CA, USA",
+    "focusAreas": [
+      "General/Any",
+      "AI/ML"
+    ],
+    "stage": "Pre-idea",
+    "fundingAmount": "$50,000 investment",
+    "equity": "Uncapped SAFE with a 20% discount",
+    "programLength": "4 weeks (March 2027)",
+    "format": "In-person (San Francisco; fellows arrange and pay for their own accommodation)",
+    "eligibility": "Builders worldwide, with a focus on Southeast Asia, committed to building a company full-time; no startup idea required; co-founders can submit one joint application",
+    "applicationDeadline": "January 11, 2027",
+    "applicationWindow": "Open now for the March 2027 fellowship",
+    "applyLink": "https://airtable.com/app4Pb9L17VwGXFVs/pagZ5oMf773WMYnpT/form",
+    "website": "https://www.iterative.vc/sf-fellowship",
+    "description": "Iterative invests $50K in selected founders to spend four weeks in San Francisco exploring what to build. Fellows get weekly 1:1s with Iterative's general partners and curated introductions to founders, operators and investors.",
+    "highlights": [
+      "$50K on an uncapped SAFE with a 20% discount",
+      "Weekly 1:1s with founders of Decide.com and Divvy Homes",
+      "No idea required; co-founders can apply together",
+      "Self-directed, not a fixed curriculum"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.iterative.vc/sf-fellowship",
+    "isNew": true
+  },
+  {
+    "id": "llama-beta-fellowship",
+    "name": "Llama Beta Fellowship (Beta Fund)",
+    "category": "Fellowship",
+    "region": "Global",
+    "country": "San Francisco, CA, USA",
+    "focusAreas": [
+      "AI/ML",
+      "Enterprise",
+      "B2B SaaS",
+      "Deep Tech"
+    ],
+    "stage": "Pre-seed",
+    "fundingAmount": "$200,000 at acceptance, up to $2M per company across pre-seed and seed",
+    "equity": "3% for the first $200K on a post-money SAFE; the remaining $1.8M deploys in future rounds, subject to triggering conditions",
+    "programLength": "12 weeks",
+    "format": "Not disclosed (offices in San Francisco, Palo Alto and Sunnyvale)",
+    "eligibility": "Founders building agent-native AI products, from any country; no company, revenue or finished idea required; cofounders apply together",
+    "applicationDeadline": "Not disclosed (applications open)",
+    "applicationWindow": "Open now for the next cohort; no closing date published",
+    "applyLink": "https://betafund.ai/apply",
+    "website": "https://betafund.ai/fellowship",
+    "description": "A 12-week program from Beta Fund that brings together 20 companies building for what it calls the agent-native era. Every company receives $200K for 3% on a standard post-money SAFE, with a commitment of up to $2M across pre-seed and seed.",
+    "highlights": [
+      "$200K for 3% at acceptance, up to $2M total",
+      "20 companies per cohort",
+      "No fees, additional equity or board seat",
+      "Cloud and model credits plus GPU access",
+      "Agent infrastructure, AI applications and enterprise AI in scope"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://betafund.ai/fellowship",
+    "isNew": true
+  },
+  {
+    "id": "human-capital-fellowship",
+    "name": "Human Capital (HC) Fellowship",
+    "category": "Fellowship",
+    "region": "Global",
+    "country": "San Francisco, CA, USA",
+    "focusAreas": [
+      "General/Any",
+      "AI/ML",
+      "B2B SaaS",
+      "Deep Tech"
+    ],
+    "stage": "Pre-idea",
+    "fundingAmount": "$50,000 per founding team member, up to $250,000 per team",
+    "equity": "No equity taken",
+    "programLength": "No fixed start or end date",
+    "format": "Hybrid — San Francisco office access; attendance encouraged but not required",
+    "eligibility": "Solo founders, co-founder pairs or teams with at least one technical person; no business idea needed; open to students, people working full-time, non-US citizens and founders who have already raised capital",
+    "applicationDeadline": "Rolling",
+    "applicationWindow": "Reviewed on a rolling basis; fellows can start as soon as they are accepted",
+    "applyLink": "https://hcfellowship.paperform.co/",
+    "website": "https://human.capital/hc-fellowship",
+    "description": "Human Capital gives exceptional engineers up to $250K with no equity and no obligation to take investment later. Its market research team schedules customer discovery calls for fellows while they search for a company to build.",
+    "highlights": [
+      "$50K per founding team member, no strings attached",
+      "Hundreds of customer discovery calls arranged for you",
+      "Small cohorts of under 10 teams",
+      "Can be combined with another accelerator or a full-time job"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://human.capital/hc-fellowship",
+    "isNew": true
+  },
+  {
+    "id": "forum-the-foundry-studio-sprint",
+    "name": "The Foundry: Forum Ventures Studio Sprint",
+    "category": "Fellowship",
+    "region": "US",
+    "country": "USA (remote)",
+    "focusAreas": [
+      "B2B SaaS",
+      "AI/ML",
+      "Enterprise"
+    ],
+    "stage": "Pre-idea",
+    "fundingAmount": "Free program; chance to pitch for $250,000 at the end",
+    "equity": "No equity taken for the sprint; if Forum invests, terms are separate and founders keep majority equity",
+    "programLength": "5 weeks, 4-6 hours per week",
+    "format": "Remote — weekly group sessions plus async support",
+    "eligibility": "Operators, domain experts and prior founders with a B2B startup idea; designed for the solo-founder stage before a company exists; can be done while employed",
+    "applicationDeadline": "Rolling — applications open for cohort 6, starting in early 2027",
+    "applicationWindow": "Open now; reviewed on a rolling basis",
+    "applyLink": "https://share.hsforms.com/1h_4i_7LQTBGKmvTeIYAABw2g4vm",
+    "website": "https://www.forumvc.com/the-foundry-studio-sprint",
+    "description": "A free five-week sprint, formerly called Builders Between Ventures, in which founders pressure-test a B2B startup idea with Forum Ventures' studio team. It ends with the option to pitch Forum for $250K, build independently or stay in the network.",
+    "highlights": [
+      "Free, remote and part-time",
+      "6 to 10 founders per cohort",
+      "1:1 work with Forum's studio team",
+      "$250K pitch at the end",
+      "No pitch deck or cofounder needed"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.forumvc.com/the-foundry-studio-sprint",
+    "isNew": true
+  },
+  {
+    "id": "ewor-fellowship",
+    "name": "EWOR Fellowship (Ideation and Traction)",
+    "category": "Fellowship",
+    "region": "Global",
+    "country": "Global (remote; US startups eligible)",
+    "focusAreas": [
+      "General/Any",
+      "AI/ML",
+      "Deep Tech"
+    ],
+    "stage": "Stage-agnostic",
+    "fundingAmount": "Traction: €500,000 on acceptance; Ideation: up to €300,000 (not all Ideation fellows receive investment)",
+    "equity": "Traction: €110K at a €1.5M post-money cap plus €390K on an uncapped MFN SAFE, no tuition fee. Ideation: up to €65K at a €1M post-money cap plus up to €235K on an uncapped MFN SAFE, and a 3% equity tuition fee if EWOR invests",
+    "programLength": "Flexible; no fixed timeline",
+    "format": "Remote — virtual-first, with optional in-person gatherings and a two-month San Francisco residency",
+    "eligibility": "Founders worldwide in any industry, from pre-idea (Ideation) to early traction (Traction); no need to change the country of incorporation",
+    "applicationDeadline": "Rolling",
+    "applicationWindow": "Fellows accepted on a rolling basis, with priority review during application cycles; the last published cycle cutoff was early December 2026",
+    "applyLink": "https://www.ewor.com/apply",
+    "website": "https://www.ewor.com/fellowship",
+    "description": "A virtual-first founder fellowship with 1:1 mentoring from partners who built companies such as SumUp, Adjust and ProGlove. It runs an Ideation track for founders without traction and a Traction track that invests €500K on acceptance.",
+    "highlights": [
+      "€500K for Traction fellows on acceptance",
+      "1:1 sparring with full-time founder-partners",
+      "No relocation or re-incorporation required",
+      "Grand Pitch to investors",
+      "About 35-40 startups selected a year"
+    ],
+    "notableAlumni": [
+      "Artifact AI (Ariel Harmoko)",
+      "Thaleron (Jorgen Tveit)",
+      "Aspect (Gleb Babiy)"
+    ],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.ewor.com/faq",
+    "isNew": true
+  },
+  {
+    "id": "onlyexit-hacker-house",
+    "name": "OnlyExit Hacker House (Cohort 1)",
+    "category": "Fellowship",
+    "region": "US",
+    "country": "Seattle, WA, USA",
+    "focusAreas": [
+      "AI/ML",
+      "B2B SaaS",
+      "Deep Tech",
+      "Climate/Impact"
+    ],
+    "stage": "Pre-seed",
+    "fundingAmount": "Not disclosed",
+    "equity": "1% equity",
+    "programLength": "10 weeks plus 2 weeks of Demo Day and investor meetings",
+    "format": "In-person (Seattle, full-time; no remote or part-time option)",
+    "eligibility": "Founders able to be on-site in Seattle full-time, working on frontier problems such as AI dev tools and agentic workflows, regulation and AI, or robotics; prior founders, ex-Big Tech builders and young builders encouraged",
+    "applicationDeadline": "Rolling — early admissions and the full batch both start in January 2027",
+    "applicationWindow": "Open now; early admissions on January 4 and full batch on January 18, 2027",
+    "applyLink": "https://onlyexit.ai/apply",
+    "website": "https://onlyexit.ai/",
+    "description": "A full-time founder residency in a 3,000 sq ft Seattle house for a batch of 10 startups, run alongside the OnlyExit fund. Teams get a custom plan from a managing partner, weekly working sessions with operators and a Demo Day with investors.",
+    "highlights": [
+      "Costs 1% equity",
+      "10 startups per batch",
+      "200+ founders and operators in the network",
+      "Banking, cloud, legal and AI tool perks",
+      "15-minute interview if shortlisted"
+    ],
+    "notableAlumni": [
+      "Reva",
+      "VESTER",
+      "Nesta",
+      "Pesito"
+    ],
+    "lastVerified": "2026-12-11",
+    "source": "https://onlyexit.ai/",
+    "isNew": true
+  },
+  {
+    "id": "gitwit-launch479-eir-fellowship",
+    "name": "Launch479 Entrepreneur in Residence Fellowship (Gitwit x Renaissance Philanthropy)",
+    "category": "Fellowship",
+    "region": "US",
+    "country": "Bentonville, AR, USA",
+    "focusAreas": [
+      "AI/ML",
+      "B2B SaaS",
+      "General/Any"
+    ],
+    "stage": "Pre-idea",
+    "fundingAmount": "$91,000 stipend over six months, paid monthly",
+    "equity": "Not disclosed",
+    "programLength": "6 months",
+    "format": "In-person (Gitwit's Bentonville office; relocation candidates considered)",
+    "eligibility": "Operators with early-stage company-building experience who want to lead a studio-originated venture; not designed for founders developing their own existing idea",
+    "applicationDeadline": "Rolling",
+    "applicationWindow": "Rolling admissions; some candidates may wait one to three months for a venture to be ready",
+    "applyLink": "https://gitwit.na.teamtailor.com/jobs/741860-entrepreneur-in-residence-fellowship",
+    "website": "https://www.renaissancephilanthropy.org/careers/entrepreneur-in-residence-fellowship-launch479-fund",
+    "description": "A six-month paid fellowship inside AI-first venture studio Gitwit, part of Renaissance Philanthropy's Northwest Arkansas Innovation Fund. Fellows lead customer discovery, early sales and investor pitching on a studio concept, with a path to becoming its founding CEO.",
+    "highlights": [
+      "$91,000 stipend",
+      "Path to founding CEO of a Gitwit venture",
+      "Work with studio engineers and design partners",
+      "Studio plans 15+ ventures in four years"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.renaissancephilanthropy.org/careers/entrepreneur-in-residence-fellowship-launch479-fund",
+    "isNew": true
+  },
+  {
+    "id": "echoher-founder-fellowship",
+    "name": "EchoHer Founder Fellowship (2027)",
+    "category": "Fellowship",
+    "region": "Global",
+    "country": "Global (remote; US startups eligible)",
+    "focusAreas": [
+      "General/Any",
+      "AI/ML",
+      "B2B SaaS",
+      "Consumer"
+    ],
+    "stage": "Pre-seed",
+    "fundingAmount": "$3,000+ grants, plus $7,500+ in founder perks (up to $10,000 was advertised for 2026)",
+    "equity": "No equity taken",
+    "programLength": "Not disclosed",
+    "format": "Not disclosed",
+    "eligibility": "Women and non-binary founders worldwide at the idea, pre-seed or early-traction stage; solo founders welcome and no incorporated company required",
+    "applicationDeadline": "Not disclosed (opens summer 2027)",
+    "applicationWindow": "Next applications open summer 2027; the 2026 cycle accepted applications until November 1, 2026",
+    "applyLink": "https://www.echoher.org/fellowship",
+    "website": "https://www.echoher.org/fellowship",
+    "description": "A fellowship from the 501(c)(3) nonprofit EchoHer that gives women and non-binary founders non-dilutive grants, education, mentorship and investor introductions. It received 313 applications in 2026, about half of them in AI and machine learning.",
+    "highlights": [
+      "Non-dilutive grants with no repayment",
+      "Office hours, mentorship and pitch opportunities",
+      "Open to all industries",
+      "No incorporation needed to apply"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.echoher.org/fellowship",
+    "isNew": true
+  },
+  {
+    "id": "mti-business-innovation-funding",
+    "name": "Maine Technology Institute Business Innovation Funding",
+    "category": "Grant",
+    "region": "US",
+    "country": "Maine, USA",
+    "focusAreas": [
+      "General/Any",
+      "AI/ML",
+      "Deep Tech",
+      "Biotech/Health",
+      "Climate/Impact"
+    ],
+    "stage": "Stage-agnostic",
+    "fundingAmount": "Grants typically $10,000–$30,000 for first-time applicants; cumulative grants up to $100,000 per company (minimum 1:1 match required)",
+    "equity": "No equity taken on grants (MTI separately offers loans and equity investments to more established companies)",
+    "programLength": "Not disclosed",
+    "format": "Remote application; Maine-based company required",
+    "eligibility": "Company with a regular place of business in Maine and at least one C-suite W2 employee or principal/founder living in Maine full-time; innovation must fall in one of MTI's seven technology sectors (including information technology), be substantially different from alternatives, and have customer validation and matching funds",
+    "applicationDeadline": "Rolling",
+    "applicationWindow": "Year-round; MTI states its core programs have no application deadlines. First step is a short Startup Questionnaire",
+    "applyLink": "https://www.mainetechnology.org/explore-funding-programs/business-innovation-funding/",
+    "website": "https://www.mainetechnology.org/",
+    "description": "Maine's state-funded technology institute makes matching grants to Maine companies developing and commercializing technical or scientific innovations. Grant tiers rise from up to $30K for prototype-stage teams to $60K–$100K cumulative for companies with customers and full-time leadership.",
+    "highlights": [
+      "Information technology is an eligible sector",
+      "No application deadline",
+      "First tier accepts solo founders working toward a prototype",
+      "Sweat equity or in-kind may cover part of the match at lower tiers"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.mainetechnology.org/explore-funding-programs/business-innovation-funding/",
+    "isNew": true
+  },
+  {
+    "id": "nebraska-innovation-fund-prototype-grant",
+    "name": "Nebraska Innovation Fund Prototype Grant",
+    "category": "Grant",
+    "region": "US",
+    "country": "Nebraska, USA",
+    "focusAreas": [
+      "General/Any",
+      "Deep Tech",
+      "Agtech/Foodtech"
+    ],
+    "stage": "Pre-seed",
+    "fundingAmount": "Up to $150,000 per project, paid by reimbursement (cash match equal to 50% of the grant required; 25% for value-added agriculture)",
+    "equity": "No equity taken",
+    "programLength": "Up to 24 months to complete the project",
+    "format": "Remote application; business must operate in Nebraska",
+    "eligibility": "Nebraska-based business with fewer than 500 employees in a non-retail primary industry adding value to products or processes in Nebraska; must be developing a product and show non-state cash matching funds at application",
+    "applicationDeadline": "June 30, 2027 (11:55 PM CDT), or earlier if the fiscal year's funds run out",
+    "applicationWindow": "Opened July 6, 2026; applications reviewed continuously until funds are exhausted",
+    "applyLink": "https://opportunity.nebraska.gov/programs/business/nif-prototype-grants/",
+    "website": "https://opportunity.nebraska.gov/programs/business/nif-prototype-grants/",
+    "description": "The Nebraska Department of Economic Development's Prototype Grant is a matching program for early-stage product development at Nebraska businesses. Funds can cover wages for employees or contractors, prototype materials, and limited pre-approved tooling or equipment.",
+    "highlights": [
+      "Up to $150,000 per project",
+      "Contractor and employee development wages are eligible costs",
+      "Platform, scalable or high-growth technology is prioritized",
+      "First-time applicants are prioritized"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://opportunity.nebraska.gov/programs/business/nif-prototype-grants/",
+    "isNew": true
+  },
+  {
+    "id": "illinois-sbir-sttr-match-program",
+    "name": "Illinois SBIR/STTR Match Program (DCEO)",
+    "category": "Grant",
+    "region": "US",
+    "country": "Illinois, USA",
+    "focusAreas": [
+      "General/Any",
+      "Deep Tech",
+      "AI/ML",
+      "Biotech/Health"
+    ],
+    "stage": "Stage-agnostic",
+    "fundingAmount": "Phase I match up to $75,000; Phase II match up to $250,000",
+    "equity": "No equity taken",
+    "programLength": "Performance period ends June 30, 2027 (per the revised NOFO)",
+    "format": "Remote application; Illinois-based company required",
+    "eligibility": "Illinois for-profit small business that has received a federal SBIR or STTR Phase I or Phase II award; applicants must be pre-qualified with the state for grants",
+    "applicationDeadline": "June 30, 2027 (5:00 PM)",
+    "applicationWindow": "Open since November 17, 2022; the June 2026 revision extended the close date to June 30, 2027",
+    "applyLink": "https://dceo.illinois.gov/aboutdceo/grantopportunities/2382-2419.html",
+    "website": "https://dceo.illinois.gov/aboutdceo/grantopportunities/2382-2419.html",
+    "description": "The Illinois Department of Commerce and Economic Opportunity matches federal SBIR/STTR awards won by Illinois companies. The program covers Phase I and, since 2025, Phase II awards, with $6.5 million in estimated total funding.",
+    "highlights": [
+      "55 awards anticipated",
+      "75% of a Phase I match is paid up front",
+      "No cost-share requirement",
+      "Requires an existing federal SBIR/STTR award"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://dceo.illinois.gov/aboutdceo/grantopportunities/2382-2419.html",
+    "isNew": true
+  },
+  {
+    "id": "montana-sbir-sttr-matching-funds",
+    "name": "Montana SBIR/STTR Matching Funds Program",
+    "category": "Grant",
+    "region": "US",
+    "country": "Montana, USA",
+    "focusAreas": [
+      "General/Any",
+      "Deep Tech",
+      "AI/ML"
+    ],
+    "stage": "Stage-agnostic",
+    "fundingAmount": "Up to $30,000 per phase",
+    "equity": "No equity taken",
+    "programLength": "Duration of the related SBIR/STTR project, with quarterly and final reports",
+    "format": "Remote application; Montana-based company required",
+    "eligibility": "For-profit company with its principal place of business in Montana that has received a federal SBIR/STTR Phase I award; program guidelines ask for application within 180 days of the Phase I start date",
+    "applicationDeadline": "Rolling — applications can be submitted at any time while the fiscal year's funds last",
+    "applicationWindow": "Year-round, until each fiscal year's funds are exhausted",
+    "applyLink": "https://commerce.mt.gov/Business/Business-Assistance/Montana-SBIR-STTR-Matching-Funds-Program",
+    "website": "https://commerce.mt.gov/Business/Business-Assistance/Montana-SBIR-STTR-Matching-Funds-Program",
+    "description": "The Montana Department of Commerce provides matching grants to technology companies working on a federal SBIR or STTR project. Funds must help complete the federal project or develop a related product or service.",
+    "highlights": [
+      "Applications accepted at any time",
+      "Covers Phase I and Phase II awardees",
+      "Requires an existing federal SBIR/STTR award"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://commerce.mt.gov/Business/Business-Assistance/Montana-SBIR-STTR-Matching-Funds-Program",
+    "isNew": true
+  },
+  {
+    "id": "west-virginia-eii-fund-sbir-match",
+    "name": "West Virginia Entrepreneurship and Innovation Investment Fund (SBIR/STTR Match and Phase 0 Grant)",
+    "category": "Grant",
+    "region": "US",
+    "country": "West Virginia, USA",
+    "focusAreas": [
+      "General/Any",
+      "Deep Tech",
+      "AI/ML"
+    ],
+    "stage": "Stage-agnostic",
+    "fundingAmount": "$2,500 Phase 0 grant for submitting a Phase I proposal; Phase I/II matching amount depends on the fund balance and is typically less than a 100% match",
+    "equity": "No equity taken",
+    "programLength": "Not disclosed",
+    "format": "Remote application; West Virginia-based company required",
+    "eligibility": "For-profit small business with its principal place of business in West Virginia; matching funds require an open federal SBIR/STTR Phase I or II award, while Phase 0 requires a submitted Phase I proposal",
+    "applicationDeadline": "January 2027 for Phase I/II matching funds (accepted each January and July; exact closing day not confirmed); Phase 0 can be applied for in any month",
+    "applicationWindow": "January and July each year for matching funds; Phase 0 year-round",
+    "applyLink": "https://wvsbdc.com/services/technology-commercialization/",
+    "website": "https://wvsbdc.com/services/technology-commercialization/",
+    "description": "Managed by the West Virginia SBDC's In-Tech program, the fund matches federal SBIR/STTR awards won by West Virginia companies. It also pays a $2,500 Phase 0 grant to companies that submit a Phase I proposal, before any federal award is made.",
+    "highlights": [
+      "Phase 0 grant needs only a submitted proposal, not a win",
+      "Two matching award periods a year",
+      "Free one-on-one commercialization mentoring through In-Tech"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://wvsbdc.com/services/technology-commercialization/",
+    "isNew": true
+  },
+  {
+    "id": "rhode-island-innovation-voucher",
+    "name": "Rhode Island Innovation Voucher Program",
+    "category": "Grant",
+    "region": "US",
+    "country": "Rhode Island, USA",
+    "focusAreas": [
+      "General/Any",
+      "Deep Tech",
+      "Biotech/Health",
+      "Climate/Impact",
+      "Govtech/Defense"
+    ],
+    "stage": "Stage-agnostic",
+    "fundingAmount": "Up to $75,000",
+    "equity": "No equity taken",
+    "programLength": "Not disclosed",
+    "format": "Remote application; Rhode Island-registered business required",
+    "eligibility": "Business with 500 or fewer employees, registered in Rhode Island with 51% of employees in the state; must partner with a Rhode Island knowledge provider (university, hospital, research organization) or, for in-house R&D, be a manufacturer with a manufacturing NAICS code",
+    "applicationDeadline": "Not disclosed (opens January 2027)",
+    "applicationWindow": "Next application cycle scheduled to open January 12, 2027",
+    "applyLink": "https://commerceri.com/innovation-voucher/",
+    "website": "https://commerceri.com/innovation-voucher/",
+    "description": "Rhode Island Commerce funds research and development carried out for small businesses by local universities, hospitals and other research institutions. Manufacturers can instead use a voucher for in-house R&D.",
+    "highlights": [
+      "Up to $75,000 for R&D",
+      "158 projects across 125 companies funded since inception (as of June 2026)",
+      "Letter of commitment from the knowledge provider required",
+      "State targeted industries get priority"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://commerceri.com/innovation-voucher/",
+    "isNew": true
+  },
+  {
+    "id": "venture-313-detroit",
+    "name": "Venture 313 (Detroit)",
+    "category": "Grant",
+    "region": "US",
+    "country": "Detroit, MI, USA",
+    "focusAreas": [
+      "General/Any",
+      "AI/ML",
+      "B2B SaaS",
+      "Fintech",
+      "Biotech/Health",
+      "Hardware"
+    ],
+    "stage": "Pre-seed",
+    "fundingAmount": "Non-dilutive grants of $250–$15,000 via TechTown Detroit; later stages can be routed to equity ($25K–$250K) or loans",
+    "equity": "No equity taken on grants; the later-stage Invest Detroit Ventures track is an equity investment",
+    "programLength": "Not disclosed",
+    "format": "Hybrid — online application; serves founders based in or building toward Detroit",
+    "eligibility": "Tech-focused founders, from first idea to post-revenue, based in Detroit or building companies that will create economic value there; grant capital is for idea and pre-product stage founders",
+    "applicationDeadline": "Rolling — one application form, with a response typically within a few business days",
+    "applicationWindow": "Year-round; no deadline listed",
+    "applyLink": "https://venture313.com/apply",
+    "website": "https://venture313.com/",
+    "description": "Venture 313 is a Gilbert Family Foundation initiative that routes Detroit tech founders to grants, equity or loans through a single application. TechTown Detroit, Invest Detroit Ventures and Detroit Development Fund each handle one stage of capital.",
+    "highlights": [
+      "Single form covers grant, equity and debt partners",
+      "Software and tech-enabled companies are a core focus",
+      "Backed by a $10M Gilbert Family Foundation commitment, renewed for two more years",
+      "Founders not yet headquartered in Detroit may apply"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://venture313.com/faq",
+    "isNew": true
+  },
+  {
+    "id": "bird-foundation-general-program",
+    "name": "BIRD Foundation General Program (U.S.-Israel Joint R&D)",
+    "category": "Grant",
+    "region": "US",
+    "country": "USA (nationwide)",
+    "focusAreas": [
+      "General/Any",
+      "AI/ML",
+      "Cybersecurity",
+      "Deep Tech",
+      "Biotech/Health",
+      "Fintech",
+      "Climate/Impact",
+      "Agtech/Foodtech"
+    ],
+    "stage": "Stage-agnostic",
+    "fundingAmount": "Conditional grant of up to 50% of joint project R&D costs, maximum $1.5 million per project",
+    "equity": "No equity taken (conditional grant; repayment due only upon commercial success)",
+    "programLength": "Not disclosed",
+    "format": "Remote application; joint project between a US company and an Israeli company",
+    "eligibility": "Two unrelated companies, one registered in the US and one in Israel, applying jointly with an innovative product that has significant commercial potential; start-ups and established companies both qualify, and software is a listed field",
+    "applicationDeadline": "May 18, 2027 (executive summary); full proposal due July 14, 2027",
+    "applicationWindow": "Two cycles a year; applicants must consult with BIRD before submitting. Decisions for this call are expected in September 2027",
+    "applyLink": "https://www.birdf.com/bird_programs/bird-general-program/",
+    "website": "https://www.birdf.com/",
+    "description": "The Israel-U.S. Binational Industrial Research and Development Foundation co-funds product development projects run jointly by one US and one Israeli company. It also helps US companies find an Israeli partner.",
+    "highlights": [
+      "Up to $1.5M per project",
+      "Takes no equity",
+      "Matchmaking support for companies without a partner",
+      "Established by the US and Israeli governments in 1977"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.birdf.com/bird_programs/bird-general-program/",
+    "isNew": true
+  },
+  {
+    "id": "hey-helen-grant",
+    "name": "Hey Helen Grant (Visionaries)",
+    "category": "Grant",
+    "region": "US",
+    "country": "USA (nationwide)",
+    "focusAreas": [
+      "General/Any",
+      "Social Impact"
+    ],
+    "stage": "Stage-agnostic",
+    "fundingAmount": "$10,000 cash to one founder each month",
+    "equity": "No equity taken",
+    "programLength": "One-time grant",
+    "format": "Remote",
+    "eligibility": "For-profit, US-registered business at least 50% women-owned with under $1M in annual revenue (pre-revenue welcome); applicant must be a legal US resident aged 18+; $15 application fee",
+    "applicationDeadline": "December 31, 2026 (11:59 PM EST); later rounds close on the last day of each month",
+    "applicationWindow": "Monthly; one application is eligible for 12 monthly rounds",
+    "applyLink": "https://visionaries.co/helen-grant/",
+    "website": "https://visionaries.co/helen-grant/",
+    "description": "Visionaries awards an unrestricted $10,000 grant each month to a woman founder building a mission-driven, for-profit US business. Applicants answer three long-form questions, and one application stays in consideration for a year.",
+    "highlights": [
+      "Unrestricted cash",
+      "Pre-revenue businesses accepted",
+      "One application covers 12 monthly rounds",
+      "$15 administrative fee"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://visionaries.co/helen-grant/",
+    "isNew": true
+  },
+  {
+    "id": "galaxy-grant-hidden-star",
+    "name": "Galaxy Grant (Hidden Star)",
+    "category": "Grant",
+    "region": "US",
+    "country": "USA (nationwide)",
+    "focusAreas": [
+      "General/Any"
+    ],
+    "stage": "Stage-agnostic",
+    "fundingAmount": "$3,500 (current grant)",
+    "equity": "No equity taken",
+    "programLength": "One-time grant",
+    "format": "Remote",
+    "eligibility": "Aimed at women and minority business owners, including people who have not started their business yet",
+    "applicationDeadline": "January 31, 2027",
+    "applicationWindow": "Recurring grants through the year; the winner of this round is announced the following week",
+    "applyLink": "https://galaxyofstars.org/galaxy-grants/",
+    "website": "https://galaxyofstars.org/galaxy-grants/",
+    "description": "Hidden Star, a 501(c)(3) non-profit supporting women and minority entrepreneurs, gives away small cash grants through a short online entry form. The current $3,500 grant is free to enter.",
+    "highlights": [
+      "Free to apply",
+      "New, experienced or aspiring owners can enter",
+      "More than $420,000 awarded since 2016",
+      "Short entry form; creates a free Galaxy of Stars account"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://galaxyofstars.org/galaxy-grants/",
+    "isNew": true
+  },
+  {
+    "id": "e2b-for-startups",
+    "name": "E2B for Startups",
+    "category": "Grant",
+    "region": "Global",
+    "country": "Global (remote; US startups eligible)",
+    "focusAreas": [
+      "AI/ML"
+    ],
+    "stage": "Pre-seed",
+    "fundingAmount": "$20,000 in one-time E2B credits plus the Pro tier",
+    "equity": "None — credits, no equity",
+    "programLength": "Not disclosed",
+    "format": "Remote",
+    "eligibility": "Startup under 3 years old that has raised less than $5M, is a first-time E2B user, and is building AI agents",
+    "applicationDeadline": "Rolling",
+    "applicationWindow": "Open year-round; no deadline listed",
+    "applyLink": "https://e2b.dev/startups/apply",
+    "website": "https://e2b.dev/startups",
+    "description": "E2B gives early-stage teams building AI agents credits for its sandboxed cloud computers, which agents use to run code, analyze data or operate a desktop. Accepted startups also get the Pro tier with 100 concurrent sandboxes.",
+    "highlights": [
+      "$20,000 in credits",
+      "Sandbox sessions up to 24 hours",
+      "No investor backing required",
+      "Works with any model or agent framework"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://e2b.dev/startups",
+    "isNew": true
+  },
+  {
+    "id": "exa-startup-program",
+    "name": "Exa Startup Program",
+    "category": "Grant",
+    "region": "Global",
+    "country": "Global (remote; US startups eligible)",
+    "focusAreas": [
+      "AI/ML",
+      "B2B SaaS"
+    ],
+    "stage": "Pre-seed",
+    "fundingAmount": "Up to $15,000 in Exa API credits; standard plan shows $2,500 on approval plus up to $5,000 matched 1:1 on reloads",
+    "equity": "None — credits, no equity",
+    "programLength": "Starting credits expire after 6 months; matched credits 12 months after enrollment",
+    "format": "Remote",
+    "eligibility": "Pre-seed through Series A startups building with AI that are new to Exa's paid plans; one plan per company, and the form accepts bootstrapped teams",
+    "applicationDeadline": "Rolling",
+    "applicationWindow": "Open year-round; most eligible teams hear back within minutes",
+    "applyLink": "https://exa.ai/startups",
+    "website": "https://exa.ai/startups",
+    "description": "Exa offers startups credits for its web search API, which supplies real-time web results to AI agents and applications. Starting credits arrive on approval and further credits unlock as a company reloads its account.",
+    "highlights": [
+      "Most applications checked automatically within minutes",
+      "Reloads matched 1:1 up to the plan cap",
+      "Higher amounts through partner programs",
+      "Bootstrapped companies can apply"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://exa.ai/startups",
+    "isNew": true
+  },
+  {
+    "id": "deepgram-startup-program",
+    "name": "Deepgram Startup Program",
+    "category": "Grant",
+    "region": "Global",
+    "country": "Global (remote; US startups eligible)",
+    "focusAreas": [
+      "AI/ML"
+    ],
+    "stage": "Stage-agnostic",
+    "fundingAmount": "Up to $100,000 in Deepgram credits; direct applicants start at $1,000",
+    "equity": "None — credits, no equity",
+    "programLength": "Credits expire 12 months after issue",
+    "format": "Remote",
+    "eligibility": "AI builder or early-stage startup in production or launching within 6 months, building its own voice AI product; agencies and consultants are excluded",
+    "applicationDeadline": "Rolling",
+    "applicationWindow": "Open year-round; Deepgram typically responds within one week",
+    "applyLink": "https://deepgram.com/startup-program",
+    "website": "https://deepgram.com/startup-program",
+    "description": "Deepgram provides startups with credits for its speech-to-text, text-to-speech and voice agent APIs. The amount depends on company stage, planned usage and whether the startup is referred by a partner investor or accelerator.",
+    "highlights": [
+      "Up to $100,000 over 12 months",
+      "Existing customers can apply",
+      "Engineering support groups and invite-only events",
+      "Larger offers through partner VCs and accelerators"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://deepgram.com/startup-program",
+    "isNew": true
+  },
+  {
+    "id": "daytona-startup-program",
+    "name": "Daytona Startup Grid",
+    "category": "Grant",
+    "region": "Global",
+    "country": "Global (remote; US startups eligible)",
+    "focusAreas": [
+      "AI/ML"
+    ],
+    "stage": "Stage-agnostic",
+    "fundingAmount": "$10,000 in credits up front, and up to $100,000",
+    "equity": "None — credits, no equity",
+    "programLength": "Not disclosed",
+    "format": "Remote",
+    "eligibility": "Startups; eligibility criteria are not listed on the program page, and the form accepts bootstrapped companies",
+    "applicationDeadline": "Rolling",
+    "applicationWindow": "Open year-round; no deadline listed, with a reply promised within hours",
+    "applyLink": "https://www.daytona.io/startups",
+    "website": "https://www.daytona.io/startups",
+    "description": "Daytona gives startups credits for its infrastructure for running AI-generated code in secure sandboxes. Listed use cases include coding agents, code interpreters, data analysis and computer use.",
+    "highlights": [
+      "$10,000 to start",
+      "Up to $100,000 total",
+      "Short online form",
+      "No funding minimum stated"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.daytona.io/startups",
+    "isNew": true
+  },
+  {
+    "id": "assemblyai-startup-program",
+    "name": "AssemblyAI Startup Program",
+    "category": "Grant",
+    "region": "Global",
+    "country": "Global (remote; US startups eligible)",
+    "focusAreas": [
+      "AI/ML"
+    ],
+    "stage": "Pre-seed",
+    "fundingAmount": "12 months of recurring free credits plus discounted pricing (credit amount not disclosed)",
+    "equity": "None — credits, no equity",
+    "programLength": "12 months",
+    "format": "Remote",
+    "eligibility": "Early-stage startups, bootstrapped through Series A, building products with voice or audio and launching within six months",
+    "applicationDeadline": "Rolling",
+    "applicationWindow": "Open year-round; applications are reviewed within one week",
+    "applyLink": "https://www.assemblyai.com/contact/startup-program",
+    "website": "https://www.assemblyai.com/contact/startup-program",
+    "description": "AssemblyAI gives voice and audio startups recurring credits for its speech-to-text, streaming and dictation APIs. Members also get startup pricing and help from a dedicated forward deployed engineer.",
+    "highlights": [
+      "Bootstrapped companies eligible",
+      "Credits arrive within 48 hours of approval",
+      "Dedicated engineer support",
+      "Startup discounts continue after credits run out"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.assemblyai.com/contact/startup-program",
+    "isNew": true
+  },
+  {
+    "id": "braintrust-for-startups",
+    "name": "Braintrust for Startups",
+    "category": "Grant",
+    "region": "Global",
+    "country": "Global (remote; US startups eligible)",
+    "focusAreas": [
+      "AI/ML",
+      "B2B SaaS"
+    ],
+    "stage": "Seed",
+    "fundingAmount": "Six months of Braintrust Pro plan access; twelve months for startups backed by partner VCs (dollar value not disclosed)",
+    "equity": "None — credits, no equity",
+    "programLength": "6 or 12 months",
+    "format": "Remote",
+    "eligibility": "New Braintrust customers at Series A or earlier with at least $100,000 in funding",
+    "applicationDeadline": "Rolling",
+    "applicationWindow": "Open year-round; applications approved as they arrive",
+    "applyLink": "https://www.braintrust.dev/startups",
+    "website": "https://www.braintrust.dev/startups",
+    "description": "Braintrust gives early-stage companies free access to its platform for tracing, evaluating and monitoring AI applications. Startups funded by partner investors at Series A or earlier get a longer free period.",
+    "highlights": [
+      "Six months of Pro for companies with $100K+ raised",
+      "Twelve months through partner VCs",
+      "Covers tracing, evals, experiments and production monitoring",
+      "New customers only"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.braintrust.dev/startups",
+    "isNew": true
+  },
+  {
+    "id": "convex-for-startups",
+    "name": "Convex for Startups",
+    "category": "Grant",
+    "region": "Global",
+    "country": "Global (remote; US startups eligible)",
+    "focusAreas": [
+      "General/Any",
+      "AI/ML",
+      "B2B SaaS"
+    ],
+    "stage": "Pre-seed",
+    "fundingAmount": "Up to 1 year of Convex Professional free, with no seat fees and 30% off usage-based fees up to $30,000",
+    "equity": "None — credits, no equity",
+    "programLength": "Up to 12 months",
+    "format": "Remote",
+    "eligibility": "Startup less than 3 years old with fewer than 20 employees, pre-seed to Series A, under $3M raised, and a live product or MVP; needs a LinkedIn, Crunchbase or similar company profile and a Convex Starter plan with a card on file",
+    "applicationDeadline": "Rolling",
+    "applicationWindow": "Open year-round; every application is reviewed by a person",
+    "applyLink": "https://www.convex.dev/startups",
+    "website": "https://www.convex.dev/startups",
+    "description": "Convex offers startups a free year of its Professional plan, a TypeScript backend with a reactive database. Approved teams pay no seat fees and get a discount on usage.",
+    "highlights": [
+      "No seat fees for up to a year",
+      "30% off usage-based fees up to $30K",
+      "MVP-stage products qualify",
+      "Human-reviewed applications"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.convex.dev/startups",
+    "isNew": true
+  },
+  {
+    "id": "openrouter-for-startups",
+    "name": "OpenRouter for Startups",
+    "category": "Grant",
+    "region": "Global",
+    "country": "Global (remote; US startups eligible)",
+    "focusAreas": [
+      "AI/ML",
+      "B2B SaaS"
+    ],
+    "stage": "Pre-seed",
+    "fundingAmount": "Up to $3,000 in inference credits plus 0% platform fees for 12 months",
+    "equity": "None — credits, no equity",
+    "programLength": "12 months of fee waivers",
+    "format": "Remote",
+    "eligibility": "Pre-Series B, venture-scalable startup building an AI-native product full-time; needs a referral from an approved OpenRouter partner, a company-domain email, and under $500 in lifetime OpenRouter spend",
+    "applicationDeadline": "Rolling",
+    "applicationWindow": "Open year-round; decisions usually within a few days",
+    "applyLink": "https://openrouter.ai/startups",
+    "website": "https://openrouter.ai/startups",
+    "description": "OpenRouter gives AI-native startups credits usable across more than 700 models through one API. Accepted companies also pay no platform or bring-your-own-key fees for a year.",
+    "highlights": [
+      "Credits work across frontier and open models",
+      "0% processing fees for 12 months",
+      "Partner referral required",
+      "One award per startup"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://openrouter.ai/startups",
+    "isNew": true
+  },
+  {
+    "id": "right-side-capital-management",
+    "name": "Right Side Capital Management",
+    "category": "VC Fund",
+    "region": "US",
+    "country": "San Francisco, CA, USA",
+    "focusAreas": [
+      "General/Any",
+      "B2B SaaS",
+      "Enterprise"
+    ],
+    "stage": "Pre-seed",
+    "fundingAmount": "$150,000–$300,000 checks into $150,000–$500,000 rounds",
+    "equity": "Equity investment; terms not disclosed",
+    "programLength": "N/A — venture investment, no program or cohort",
+    "format": "Direct investment — pitch the firm via its website or contact details",
+    "eligibility": "Capital-efficient tech startups with roughly $5K–$30K+ MRR raising at $1.5M–$4M valuations. Automatic no for pre-revenue companies, rounds over $1M, valuations/caps over $6M, more than $500K prior outside investment, or no full-time founder.",
+    "applicationDeadline": "Rolling",
+    "applicationWindow": "Rolling — pitch any time",
+    "applyLink": "https://www.rightsidecapital.com/submit",
+    "website": "https://www.rightsidecapital.com/",
+    "description": "Right Side Capital Management is a San Francisco quantitative pre-VC investor that takes applications directly through its website and usually answers in about a week. It reports 2,100+ investments across 46 US states and eight funds as of 2026.",
+    "highlights": [
+      "Yes-or-no answer in about a week",
+      "No warm introduction required; firm says two-thirds of recent direct investments went to cold applicants",
+      "First-time founders with no prior investment welcome",
+      "Published hard limits on round size, valuation and traction"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.rightsidecapital.com/submit",
+    "isNew": true
+  },
+  {
+    "id": "vela-partners",
+    "name": "Vela Partners",
+    "category": "VC Fund",
+    "region": "US",
+    "country": "San Francisco, CA, USA",
+    "focusAreas": [
+      "AI/ML",
+      "B2B SaaS",
+      "Enterprise"
+    ],
+    "stage": "Pre-seed",
+    "fundingAmount": "$100,000–$500,000 seed checks",
+    "equity": "Equity investment; terms not disclosed",
+    "programLength": "N/A — venture investment, no program or cohort",
+    "format": "Direct investment — pitch the firm via its website or contact details",
+    "eligibility": "AI startups from inception through Series A; the firm invests only in AI.",
+    "applicationDeadline": "Rolling",
+    "applicationWindow": "Rolling — pitch any time",
+    "applyLink": "https://vela.partners/contact",
+    "website": "https://vela.partners/",
+    "description": "Vela Partners is a San Francisco venture firm that has invested only in AI since it was founded in 2017. It uses in-house quantitative models to evaluate founders and states soft commits within two to seven days.",
+    "highlights": [
+      "AI-only investor since 2017",
+      "Soft commits in 2–7 days",
+      "Contact form plus a free Entrepreneur OS tool that gives founders an instant read",
+      "Introductions to customers and follow-on capital"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://vela.partners/contact",
+    "isNew": true
+  },
+  {
+    "id": "ascend-vc",
+    "name": "Ascend",
+    "category": "VC Fund",
+    "region": "US",
+    "country": "Seattle, WA, USA",
+    "focusAreas": [
+      "AI/ML",
+      "B2B SaaS",
+      "Enterprise",
+      "Deep Tech"
+    ],
+    "stage": "Pre-seed",
+    "fundingAmount": "$250,000–$750,000 preferred check size",
+    "equity": "Equity investment; terms not disclosed",
+    "programLength": "N/A — venture investment, no program or cohort",
+    "format": "Direct investment — pitch the firm via its website or contact details",
+    "eligibility": "US founders at inception/pre-seed building in AI, software and frontier technology; Seattle first, but the firm invests across the US.",
+    "applicationDeadline": "Rolling",
+    "applicationWindow": "Rolling — pitch any time",
+    "applyLink": "https://www.ascend.vc/about",
+    "website": "https://www.ascend.vc/",
+    "description": "Ascend is a Seattle first-check venture firm led by founder Kirby Winfield that announced a $17 million Fund III in November 2026. It backs AI, software and frontier-technology founders at inception, and partner email addresses are published on its site.",
+    "highlights": [
+      "$17M Fund III announced November 11, 2026",
+      "70+ portfolio companies and 15 acquisitions",
+      "Partner emails published on the About page",
+      "Future Founders form for people not yet started"
+    ],
+    "notableAlumni": [
+      "Yoodli",
+      "Clarify",
+      "Govstream"
+    ],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.ascend.vc/about",
+    "isNew": true
+  },
+  {
+    "id": "lobby-capital",
+    "name": "Lobby Capital",
+    "category": "VC Fund",
+    "region": "US",
+    "country": "Palo Alto, CA, USA",
+    "focusAreas": [
+      "General/Any",
+      "B2B SaaS",
+      "Enterprise",
+      "AI/ML"
+    ],
+    "stage": "Stage-agnostic",
+    "fundingAmount": "Check size not disclosed",
+    "equity": "Equity investment; terms not disclosed",
+    "programLength": "N/A — venture investment, no program or cohort",
+    "format": "Direct investment — pitch the firm via its website or contact details",
+    "eligibility": "Tech-enabled startups targeting very large markets; specific stage and geography limits are not disclosed on the site.",
+    "applicationDeadline": "Rolling",
+    "applicationWindow": "Rolling — pitch any time",
+    "applyLink": "https://lobby.vc/contact/",
+    "website": "https://lobby.vc/",
+    "description": "Lobby Capital is a Palo Alto venture firm formed by the August Capital team, with a community built around its Lobby Conferences. Founders are invited to email an executive summary or pitch deck to contact@lobby.vc.",
+    "highlights": [
+      "Accepts decks by email at contact@lobby.vc",
+      "Partner-led, hands-on approach",
+      "Access to a network of 2,000+ Lobby Conference entrepreneurs",
+      "Firm news posted through April 2026"
+    ],
+    "notableAlumni": [
+      "Smart Access",
+      "Kolena",
+      "Baton AI"
+    ],
+    "lastVerified": "2026-12-11",
+    "source": "https://lobby.vc/contact/",
+    "isNew": true
+  },
+  {
+    "id": "qca-ventures",
+    "name": "QCA Ventures (formerly Queen City Angels)",
+    "category": "VC Fund",
+    "region": "US",
+    "country": "Cincinnati, OH, USA",
+    "focusAreas": [
+      "General/Any",
+      "B2B SaaS",
+      "Enterprise",
+      "Biotech/Health",
+      "Hardware"
+    ],
+    "stage": "Seed",
+    "fundingAmount": "Check size not disclosed",
+    "equity": "Equity investment; terms not disclosed",
+    "programLength": "N/A — venture investment, no program or cohort",
+    "format": "Direct investment — pitch the firm via its website or contact details",
+    "eligibility": "High-growth, technology-driven startups; main verticals are information technology (B2B SaaS preferred), life sciences, advanced materials and advanced manufacturing.",
+    "applicationDeadline": "Rolling",
+    "applicationWindow": "Rolling — pitch any time",
+    "applyLink": "https://www.qca.com/entrepreneurs/",
+    "website": "https://www.qca.com/",
+    "description": "QCA Ventures is a Cincinnati-area angel group that rebranded from Queen City Angels in February 2026 to reflect its national investment scope. Founders start with a short online questionnaire before being asked to apply formally.",
+    "highlights": [
+      "More than 215 angel investors",
+      "$128M invested across 123 companies",
+      "B2B SaaS preferred within IT",
+      "Mentoring and Entrepreneur Boot Camp available to founders"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.qca.com/entrepreneurs/",
+    "isNew": true
+  },
+  {
+    "id": "character-capital",
+    "name": "Character Capital",
+    "category": "VC Fund",
+    "region": "US",
+    "country": "USA (nationwide)",
+    "focusAreas": [
+      "AI/ML",
+      "B2B SaaS",
+      "Enterprise",
+      "Deep Tech"
+    ],
+    "stage": "Pre-seed",
+    "fundingAmount": "Up to $2,000,000 per company",
+    "equity": "Equity investment; terms not disclosed",
+    "programLength": "N/A — venture investment, no program or cohort",
+    "format": "Direct investment — pitch the firm via its website or contact details",
+    "eligibility": "Technical founders building frontier applications of software, from inception through seed. Only companies incorporated in the USA.",
+    "applicationDeadline": "Rolling",
+    "applicationWindow": "Rolling — pitch any time",
+    "applyLink": "https://contact.character.vc/",
+    "website": "https://www.character.vc/",
+    "description": "Character is a boutique venture fund run by former GV partners Jake Knapp and John Zeratsky with Eli Blee-Goldman, actively investing from a $52 million fund. It leads pre-seed and seed rounds and runs design and foundation sprints with founders.",
+    "highlights": [
+      "Site states it is actively investing from a $52M fund",
+      "Leads pre-seed and seed rounds",
+      "Hands-on sprints from the creators of the Design Sprint",
+      "Open contact form for founders"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.character.vc/",
+    "isNew": true
+  },
+  {
+    "id": "connetic-ventures",
+    "name": "Connetic Ventures",
+    "category": "VC Fund",
+    "region": "US",
+    "country": "Covington, KY, USA",
+    "focusAreas": [
+      "General/Any",
+      "AI/ML",
+      "B2B SaaS",
+      "Consumer",
+      "Fintech"
+    ],
+    "stage": "Pre-seed",
+    "fundingAmount": "$250,000–$500,000 checks",
+    "equity": "Equity investment; terms not disclosed",
+    "programLength": "N/A — venture investment, no program or cohort",
+    "format": "Direct investment — pitch the firm via its website or contact details",
+    "eligibility": "Pre-seed and seed companies in North America where software or technology is a meaningful differentiator, valued at $15M or below. Sector agnostic.",
+    "applicationDeadline": "Rolling",
+    "applicationWindow": "Rolling — pitch any time",
+    "applyLink": "https://www.wendal.io/invite/connetic",
+    "website": "https://www.conneticventures.com/",
+    "description": "Connetic Ventures is a Kentucky venture firm that screens every application with Wendal, its in-house AI analyst, in a roughly 20-minute chat. It says 92% of founders get a clear yes or no within three business days.",
+    "highlights": [
+      "No pitch deck or warm introduction needed",
+      "Decision in 3 business days for most applicants",
+      "First conversation to term sheet in roughly 2 weeks",
+      "Funded companies in 34 states"
+    ],
+    "notableAlumni": [
+      "Acorns",
+      "FirstIgnite",
+      "Abre",
+      "Letterhead"
+    ],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.conneticventures.com/",
+    "isNew": true
+  },
+  {
+    "id": "mudita-venture-partners",
+    "name": "Mudita Venture Partners",
+    "category": "VC Fund",
+    "region": "US",
+    "country": "Detroit, MI, USA",
+    "focusAreas": [
+      "AI/ML",
+      "B2B SaaS",
+      "Enterprise"
+    ],
+    "stage": "Seed",
+    "fundingAmount": "$1,000,000–$2,500,000 initial checks; up to $5,000,000 per company",
+    "equity": "Equity investment; terms not disclosed",
+    "programLength": "N/A — venture investment, no program or cohort",
+    "format": "Direct investment — pitch the firm via its website or contact details",
+    "eligibility": "AI-first B2B software companies raising seed or Series A with revenue growth and early product-market fit, generally $1M–$5M ARR.",
+    "applicationDeadline": "Rolling",
+    "applicationWindow": "Rolling — pitch any time",
+    "applyLink": "https://muditavp.com/connect/",
+    "website": "https://muditavp.com/",
+    "description": "Mudita Venture Partners is a Detroit early-stage firm that announced the final close of its $120 million Fund II on December 1, 2026. Fund II has made 16 investments and the firm plans about 20 more over three years.",
+    "highlights": [
+      "$120M Fund II closed December 2026",
+      "About 20 more Fund II investments planned",
+      "Dedicated pitch address: pitch@muditavp.com",
+      "Looks for $1M–$5M ARR, so best once revenue is established"
+    ],
+    "notableAlumni": [
+      "Implentio",
+      "Koda Health",
+      "Cableteque"
+    ],
+    "lastVerified": "2026-12-11",
+    "source": "https://muditavp.com/mudita-closes-120-million-fund-ii/",
+    "isNew": true
+  },
+  {
+    "id": "u-and-i-ventures",
+    "name": "U&I Ventures",
+    "category": "VC Fund",
+    "region": "US",
+    "country": "San Francisco, CA, USA",
+    "focusAreas": [
+      "AI/ML",
+      "Cybersecurity",
+      "Enterprise",
+      "B2B SaaS"
+    ],
+    "stage": "Seed",
+    "fundingAmount": "$250,000–$800,000+ checks",
+    "equity": "Equity investment; terms not disclosed",
+    "programLength": "N/A — venture investment, no program or cohort",
+    "format": "Direct investment — pitch the firm via its website or contact details",
+    "eligibility": "Pre-seed and seed technical founders building AI-native software infrastructure across security, engineering and IT.",
+    "applicationDeadline": "Rolling",
+    "applicationWindow": "Rolling — pitch any time",
+    "applyLink": "https://uandi.vc/faq-3",
+    "website": "https://uandi.vc/",
+    "description": "U&I Ventures is a San Francisco seed firm founded by Kim Moore in 2025 that closed an oversubscribed $32.237 million debut fund in October 2026. It backs AI-native enterprise infrastructure and connects founders with a community of about 1,800 CIOs, CTOs and CISOs.",
+    "highlights": [
+      "$32.237M debut fund closed October 2026",
+      "Decks accepted at deals@uandi.vc",
+      "Next steps within 24 hours of meeting; diligence takes 2–4 weeks",
+      "Introductions to 1,800 technical operators"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://uandi.vc/faq-3",
+    "isNew": true
+  },
+  {
+    "id": "bag-ventures",
+    "name": "BAG Ventures",
+    "category": "VC Fund",
+    "region": "US",
+    "country": "San Francisco, CA, USA",
+    "focusAreas": [
+      "AI/ML",
+      "B2B SaaS",
+      "Enterprise",
+      "Cybersecurity"
+    ],
+    "stage": "Pre-seed",
+    "fundingAmount": "Check size not disclosed",
+    "equity": "Equity investment; terms not disclosed",
+    "programLength": "N/A — venture investment, no program or cohort",
+    "format": "Direct investment — pitch the firm via its website or contact details",
+    "eligibility": "Pre-seed and seed founders selling to enterprises, in AI data infrastructure, compute, physical and edge AI, AI-native security, agentic infrastructure and vertical service-as-software.",
+    "applicationDeadline": "Rolling",
+    "applicationWindow": "Rolling — pitch any time",
+    "applyLink": "https://airtable.com/appwHNLBw6op0bUog/pagrHfunrrPRxwyXu/form",
+    "website": "https://www.bagvc.com/",
+    "description": "BAG Ventures is a San Francisco pre-seed and seed firm led by former Google executives Bonita C. Stewart and Jackson Georges, Jr. It backs enterprise AI startups and offers engineering, go-to-market and fundraising support through a network of 150 operator LPs.",
+    "highlights": [
+      "Fund I close announced September 2026",
+      "150 operator LPs",
+      "Engineer-led help with technical diligence",
+      "Open get-in-touch form on the site"
+    ],
+    "notableAlumni": [
+      "Lanai",
+      "Nomadic",
+      "BizTrip",
+      "Kuddo"
+    ],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.bagvc.com/",
+    "isNew": true
+  },
+  {
+    "id": "vermilion-cliffs-ventures",
+    "name": "Vermilion Cliffs Ventures",
+    "category": "VC Fund",
+    "region": "US",
+    "country": "USA (nationwide)",
+    "focusAreas": [
+      "AI/ML",
+      "Cybersecurity",
+      "Enterprise",
+      "B2B SaaS"
+    ],
+    "stage": "Pre-seed",
+    "fundingAmount": "$200,000–$500,000 checks",
+    "equity": "Equity investment; terms not disclosed",
+    "programLength": "N/A — venture investment, no program or cohort",
+    "format": "Direct investment — pitch the firm via its website or contact details",
+    "eligibility": "Technical founders at pre-seed and seed building technical products: developer tools, infrastructure, data, AI and security.",
+    "applicationDeadline": "Rolling",
+    "applicationWindow": "Rolling — pitch any time",
+    "applyLink": "https://www.vermilion.fund/about",
+    "website": "https://www.vermilion.fund/",
+    "description": "Vermilion Cliffs Ventures is an early-stage fund led by general partner Ashley Smith, an operator with experience at Twilio, Parse, GitHub and GitLab. It backs technical founders and helps them build their early go-to-market engine.",
+    "highlights": [
+      "$25M Fund II close reported July 2026",
+      "Often the first check",
+      "Hands-on go-to-market and launch support",
+      "Contact listed as info@vermilion.fund"
+    ],
+    "notableAlumni": [
+      "Catio",
+      "Cognee",
+      "Aranya"
+    ],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.vermilion.fund/about",
+    "isNew": true
+  },
+  {
+    "id": "amity-ventures",
+    "name": "Amity Ventures",
+    "category": "VC Fund",
+    "region": "US",
+    "country": "San Francisco, CA, USA",
+    "focusAreas": [
+      "AI/ML",
+      "B2B SaaS",
+      "Enterprise",
+      "Biotech/Health",
+      "Consumer"
+    ],
+    "stage": "Pre-seed",
+    "fundingAmount": "$1,000,000–$5,000,000 initial checks (leads rounds)",
+    "equity": "Equity investment; terms not disclosed",
+    "programLength": "N/A — venture investment, no program or cohort",
+    "format": "Direct investment — pitch the firm via its website or contact details",
+    "eligibility": "Founders from pre-incorporation through seed, occasionally Series A; US-focused. The firm does not back direct competitors of its portfolio companies.",
+    "applicationDeadline": "Rolling",
+    "applicationWindow": "Rolling — pitch any time",
+    "applyLink": "https://amity.vc/#contact",
+    "website": "https://amity.vc/",
+    "description": "Amity Ventures is a San Francisco early-stage firm that leads rounds and makes only three to five investments per year from its current fund, Amity III. It asks founders to send a short email to founders@amity.vc covering the company, the founder's edge and the raise.",
+    "highlights": [
+      "Invests as early as pre-incorporation",
+      "Takes a board seat and works closely with founders",
+      "Published pitching guide, including a file for AI agents",
+      "Three to five new companies per year"
+    ],
+    "notableAlumni": [
+      "MaintainX",
+      "OpenEvidence",
+      "Evisort",
+      "Ditto",
+      "Sully.ai"
+    ],
+    "lastVerified": "2026-12-11",
+    "source": "https://amity.vc/skill.md",
+    "isNew": true
+  },
+  {
+    "id": "new-world-angels",
+    "name": "New World Angels",
+    "category": "VC Fund",
+    "region": "US",
+    "country": "Boca Raton, FL, USA",
+    "focusAreas": [
+      "General/Any",
+      "B2B SaaS",
+      "Biotech/Health",
+      "AI/ML"
+    ],
+    "stage": "Seed",
+    "fundingAmount": "$250,000–$2,000,000 typical investment",
+    "equity": "Equity investment; terms not disclosed",
+    "programLength": "N/A — venture investment, no program or cohort",
+    "format": "Direct investment — pitch the firm via its website or contact details",
+    "eligibility": "Post-revenue companies with a defensible advantage. Primary focus is Florida, but US-based companies elsewhere that fit the thesis may apply.",
+    "applicationDeadline": "Rolling",
+    "applicationWindow": "Rolling — pitch any time",
+    "applyLink": "https://www.newworldangels.com/entrepreneurs",
+    "website": "https://www.newworldangels.com/",
+    "description": "New World Angels is a Florida angel network with 130+ members and more than $80 million invested. Founders apply through Dealum, and a successful funding process typically takes about 90 days.",
+    "highlights": [
+      "Can lead larger syndicated rounds",
+      "130+ network members",
+      "Every application is reviewed",
+      "Follow-on investment in Swift Sync announced October 2026"
+    ],
+    "notableAlumni": [
+      "Swift Sync"
+    ],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.newworldangels.com/entrepreneurs",
+    "isNew": true
+  },
+  {
+    "id": "success-venture-partners",
+    "name": "Success Venture Partners (SuccessVP)",
+    "category": "VC Fund",
+    "region": "US",
+    "country": "San Francisco, CA, USA",
+    "focusAreas": [
+      "AI/ML",
+      "B2B SaaS",
+      "Enterprise"
+    ],
+    "stage": "Pre-seed",
+    "fundingAmount": "Check size not disclosed",
+    "equity": "Equity investment; terms not disclosed",
+    "programLength": "N/A — venture investment, no program or cohort",
+    "format": "Direct investment — pitch the firm via its website or contact details",
+    "eligibility": "Pre-seed and seed founders building applied AI products.",
+    "applicationDeadline": "Rolling",
+    "applicationWindow": "Rolling — pitch any time",
+    "applyLink": "https://successvp.com/#pitch",
+    "website": "https://successvp.com/",
+    "description": "Success Venture Partners is a San Francisco seed fund led by John Gleeson and backed by customer success leaders. It leads pre-seed and seed rounds in applied AI and helps founders turn pilots into retained customers.",
+    "highlights": [
+      "150+ customer success leaders as LPs",
+      "Says it leads pre-seed and seed rounds",
+      "5,000+ operators in its community",
+      "Pitch form plus info@successvp.com"
+    ],
+    "notableAlumni": [
+      "1Mind",
+      "Vector AI",
+      "Waystation AI"
+    ],
+    "lastVerified": "2026-12-11",
+    "source": "https://successvp.com/",
+    "isNew": true
+  },
+  {
+    "id": "menlo-ventures-inception-fund",
+    "name": "Menlo Ventures Inception Fund",
+    "category": "VC Fund",
+    "region": "US",
+    "country": "Menlo Park, CA, USA",
+    "focusAreas": [
+      "AI/ML",
+      "B2B SaaS",
+      "Enterprise",
+      "Consumer"
+    ],
+    "stage": "Pre-idea",
+    "fundingAmount": "Typically a small SAFE of about $100,000 per founder, followed by a full pre-seed if both sides continue",
+    "equity": "Initial investment via SAFE; terms not disclosed",
+    "programLength": "Inception sprint of up to 3 months",
+    "format": "Direct investment — pitch the firm via its website or contact details",
+    "eligibility": "Solo founders or teams building with AI who have not raised institutional capital, from exploring an idea to signing first customers; angel funding is fine.",
+    "applicationDeadline": "Rolling",
+    "applicationWindow": "Rolling — apply any time",
+    "applyLink": "https://airtable.com/appsgAjNoZGXg0c9n/shrFR6IhwlsmTeSLM",
+    "website": "https://menlovc.com/inception-fund/",
+    "description": "The Inception Fund is Menlo Ventures' pre-seed fund for founders at the earliest stage of building AI-native companies. It supports about 10 founders a year with funding and an inception sprint of up to three months with 10–20 hours per week of hands-on help.",
+    "highlights": [
+      "Rolling applications with a reply within two weeks",
+      "Pre-product and pre-revenue founders welcome",
+      "10–20 hours per week with the Menlo team",
+      "Solo founders accepted, with help finding a co-founder"
+    ],
+    "notableAlumni": [
+      "Squint",
+      "Alma",
+      "AssembleAI",
+      "Atta"
+    ],
+    "lastVerified": "2026-12-11",
+    "source": "https://menlovc.com/inception-fund/",
+    "isNew": true
+  },
+  {
+    "id": "tsv-capital",
+    "name": "TSV Capital (TSVC)",
+    "category": "VC Fund",
+    "region": "US",
+    "country": "Los Altos, CA, USA",
+    "focusAreas": [
+      "Deep Tech",
+      "AI/ML",
+      "Hardware",
+      "Enterprise"
+    ],
+    "stage": "Pre-seed",
+    "fundingAmount": "$1,000,000–$3,000,000 at pre-seed and seed",
+    "equity": "Equity investment; terms not disclosed",
+    "programLength": "N/A — venture investment, no program or cohort",
+    "format": "Direct investment — pitch the firm via its website or contact details",
+    "eligibility": "Technical founders at pre-seed and seed, in areas from AI and robotics to advanced manufacturing and energy systems.",
+    "applicationDeadline": "Rolling",
+    "applicationWindow": "Rolling — pitch any time",
+    "applyLink": "https://tsvcap.com/apply/founder/",
+    "website": "https://tsvcap.com/",
+    "description": "TSV Capital is a Silicon Valley venture firm founded in 2010 as TEEC Angel Fund and built by entrepreneurs and engineers. Founders can upload a deck through its online form, and the firm says its team reads every submission.",
+    "highlights": [
+      "Every submission is read by the team",
+      "Deck upload form open to all founders",
+      "Founder community and partner events",
+      "Deep-tech roots, so best for technically differentiated products"
+    ],
+    "notableAlumni": [
+      "Zūm"
+    ],
+    "lastVerified": "2026-12-11",
+    "source": "https://tsvcap.com/apply/founder/",
+    "isNew": true
+  },
+  {
+    "id": "differential-ventures",
+    "name": "Differential Ventures",
+    "category": "VC Fund",
+    "region": "US",
+    "country": "New York, NY, USA",
+    "focusAreas": [
+      "AI/ML",
+      "B2B SaaS",
+      "Enterprise",
+      "Cybersecurity"
+    ],
+    "stage": "Pre-seed",
+    "fundingAmount": "$250,000–$3,000,000 initial checks",
+    "equity": "Equity investment; terms not disclosed",
+    "programLength": "N/A — venture investment, no program or cohort",
+    "format": "Direct investment — pitch the firm via its website or contact details",
+    "eligibility": "Pre-seed and seed data-centric B2B tech companies, including AI-powered business software, ML tooling, engineering infrastructure, and AI security and data privacy.",
+    "applicationDeadline": "Rolling",
+    "applicationWindow": "Rolling — pitch any time",
+    "applyLink": "https://www.differential.vc/contact-us/submit-a-deck-form",
+    "website": "https://www.differential.vc/",
+    "description": "Differential Ventures is a New York pre-seed and seed firm investing in data-centric, AI-native B2B companies. It can lead, co-lead or follow, and led askpolly's $3 million seed round announced in September 2026.",
+    "highlights": [
+      "Three-minute pitch form",
+      "Leads, co-leads or follows",
+      "Reserves capital for follow-on rounds",
+      "Portfolio news posted through late 2026"
+    ],
+    "notableAlumni": [
+      "askpolly",
+      "Valence AI",
+      "Orchestra",
+      "Circuit Mind"
+    ],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.differential.vc/",
+    "isNew": true
+  },
+  {
+    "id": "operator-collective",
+    "name": "Operator Collective",
+    "category": "VC Fund",
+    "region": "US",
+    "country": "USA (nationwide)",
+    "focusAreas": [
+      "B2B SaaS",
+      "Enterprise",
+      "AI/ML",
+      "Cybersecurity"
+    ],
+    "stage": "Seed",
+    "fundingAmount": "Check size not disclosed",
+    "equity": "Equity investment; terms not disclosed",
+    "programLength": "N/A — venture investment, no program or cohort",
+    "format": "Direct investment — pitch the firm via its website or contact details",
+    "eligibility": "Early-stage founders of B2B software businesses; specific stage and geography limits are not disclosed on the site.",
+    "applicationDeadline": "Rolling",
+    "applicationWindow": "Rolling — pitch any time",
+    "applyLink": "https://airtable.com/embed/shr2wbKDB4FGL7S3p",
+    "website": "https://www.operatorcollective.com/",
+    "description": "Operator Collective is a B2B venture firm founded by Mallun Yen in 2019 and backed by more than 250 operator LPs from enterprise tech companies. Founders can submit a funding proposal through an open form linked in the site footer.",
+    "highlights": [
+      "250+ operator LPs",
+      "Open funding proposal form",
+      "Customer and hiring introductions from LPs",
+      "Listed among investors in Mintive's $11M funding, October 2026"
+    ],
+    "notableAlumni": [
+      "Ramp",
+      "Hex",
+      "Midi Health",
+      "DataGrail",
+      "Hightouch"
+    ],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.operatorcollective.com/",
+    "isNew": true
+  },
+  {
+    "id": "heavybit",
+    "name": "Heavybit",
+    "category": "VC Fund",
+    "region": "US",
+    "country": "USA (nationwide)",
+    "focusAreas": [
+      "Enterprise",
+      "AI/ML",
+      "B2B SaaS",
+      "Cybersecurity"
+    ],
+    "stage": "Pre-seed",
+    "fundingAmount": "$500,000–$5,000,000 per its homepage (its FAQ states $500,000–$10,000,000)",
+    "equity": "Equity investment; terms not disclosed",
+    "programLength": "N/A — venture investment, no program or cohort",
+    "format": "Direct investment — pitch the firm via its website or contact details",
+    "eligibility": "Early-stage technical founders building enterprise infrastructure: developer tools, AI, cloud-native infrastructure, open source, DevOps and DevSecOps.",
+    "applicationDeadline": "Rolling",
+    "applicationWindow": "Rolling — pitch any time",
+    "applyLink": "https://www.heavybit.com/apply",
+    "website": "https://www.heavybit.com/",
+    "description": "Heavybit is a venture firm that invests in enterprise infrastructure startups from day zero through Series A and prefers to lead or co-lead pre-seed and seed rounds. It accepts applications from technical founders year round.",
+    "highlights": [
+      "Applications accepted year round",
+      "Prefers to lead or co-lead",
+      "1,000+ domain-specific advisors",
+      "New portfolio company Mubit announced October 2026"
+    ],
+    "notableAlumni": [
+      "Tailscale",
+      "Snyk",
+      "LaunchDarkly",
+      "Sanity"
+    ],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.heavybit.com/faq",
+    "isNew": true
+  },
+  {
+    "id": "cofounders-capital",
+    "name": "Cofounders Capital",
+    "category": "VC Fund",
+    "region": "US",
+    "country": "North Carolina, USA",
+    "focusAreas": [
+      "B2B SaaS",
+      "Enterprise"
+    ],
+    "stage": "Seed",
+    "fundingAmount": "Check size not disclosed",
+    "equity": "Equity investment; terms not disclosed",
+    "programLength": "N/A — venture investment, no program or cohort",
+    "format": "Direct investment — pitch the firm via its website or contact details",
+    "eligibility": "Early-stage B2B software companies located in the Southeast US (AL, AR, FL, GA, KY, LA, MD, MS, NC, SC, TN, VA, WV). No hardware, medical devices or life sciences.",
+    "applicationDeadline": "Rolling",
+    "applicationWindow": "Rolling — pitch any time",
+    "applyLink": "https://www.cofounderscapital.com/contact/",
+    "website": "https://www.cofounderscapital.com/",
+    "description": "Cofounders Capital is a North Carolina venture firm leading seed-stage B2B software investments across the Southeast. Founders submit their pitch through the website's contact form.",
+    "highlights": [
+      "Seeks to be the first institutional investor",
+      "40 investments and 10 exits",
+      "$95M assets under management",
+      "Southeast-based companies only"
+    ],
+    "notableAlumni": [
+      "Second Nature (formerly FilterEasy)"
+    ],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.cofounderscapital.com/contact/",
+    "isNew": true
   }
 ];
