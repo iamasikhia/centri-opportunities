@@ -242,8 +242,8 @@ window.OPPORTUNITIES = [
     "programLength": "12 weeks",
     "format": "In-person, San Francisco, CA",
     "eligibility": "Early-stage (pre-seed/seed) founders worldwide, originally gaming-focused but now majority AI/software companies; a Global Founders Program assists with visas and relocation. Highly selective, with an acceptance rate under 0.4%.",
-    "applicationDeadline": "November 1, 2026 (SR008 cohort; runs February 1–April 16, 2027 in San Francisco; later applications considered for the following cohort)",
-    "applicationWindow": "Roughly 2-3 cohorts per year (e.g., SR006, SR007)",
+    "applicationDeadline": "Rolling (reviewed year-round)",
+    "applicationWindow": "Applications reviewed year-round; those sent after November 1, 2026 count for the residency after SR008 (February 1 to April 16, 2027)",
     "applyLink": "https://speedrun.a16z.com/apply",
     "website": "https://speedrun.a16z.com/",
     "description": "a16z Speedrun is Andreessen Horowitz's intensive 12-week, in-person accelerator, originally built for game studios but now dominated by AI and B2B startups. It offers up to $1M in funding, over $5M in partner credits, and culminates in a Demo Day before 1,000+ investors.",
@@ -258,9 +258,9 @@ window.OPPORTUNITIES = [
       "August",
       "Third Space"
     ],
-    "lastVerified": "2026-10-15",
+    "lastVerified": "2026-12-11",
     "suggested": {
-      "rank": 10,
+      "rank": 16,
       "why": "Backs early AI and B2B software, and its founder network is full of companies about to launch.",
       "note": "Very selective, takes 10% for the first $500,000, and runs in person in San Francisco. Applying now counts for the residency after February."
     }
@@ -644,7 +644,7 @@ window.OPPORTUNITIES = [
     "programLength": "12 weeks",
     "format": "In-person — San Francisco & Menlo Park, CA (relocation required)",
     "eligibility": "Any founder starting a company, including solo founders and idea-stage teams as well as those with early traction; companies that have previously raised up to $2M are still eligible.",
-    "applicationDeadline": "W27 regular deadline closed October 4, 2026; later applications reviewed on a rolling basis (PearX accepts applications year-round)",
+    "applicationDeadline": "Rolling (accepted year-round)",
     "applicationWindow": "Biannual — Summer (S) and Winter (W) cohorts",
     "applyLink": "https://pear.vc/pearx-application/",
     "website": "https://pear.vc/pearx/",
@@ -661,9 +661,9 @@ window.OPPORTUNITIES = [
       "Nova Credit",
       "Cardless"
     ],
-    "lastVerified": "2026-10-15",
+    "lastVerified": "2026-12-11",
     "suggested": {
-      "rank": 11,
+      "rank": 17,
       "why": "Takes pre-seed teams all year, with hands-on help on go-to-market and the next raise.",
       "note": "In person for 12 weeks; equity varies by deal."
     }
@@ -1070,7 +1070,7 @@ window.OPPORTUNITIES = [
     "notableAlumni": [],
     "lastVerified": "2026-10-15",
     "suggested": {
-      "rank": 2,
+      "rank": 5,
       "why": "Made for pre-seed B2B software with an MVP in market, and strong on sales and go-to-market help, which is what turns pilots into paying teams.",
       "note": "Takes 7.5% equity for $100,000. The next program starts in January, so ask which cohort is open."
     }
@@ -1948,7 +1948,7 @@ window.OPPORTUNITIES = [
     ],
     "lastVerified": "2026-07-12",
     "suggested": {
-      "rank": 20,
+      "rank": 27,
       "why": "Free Azure credits with no funding or revenue required, useful for AI and rendering costs.",
       "note": "Credits come in tiers; the full $150,000 is not automatic."
     }
@@ -3175,8 +3175,8 @@ window.OPPORTUNITIES = [
     "programLength": "1 year (12-month remote program)",
     "format": "Remote — fully distributed, with community events like 'Tiny Fest' for in-person networking",
     "eligibility": "B2B SaaS 'bootstrapper' founders who can show product-market signal, typically $500+ MRR; explicitly does NOT invest in pre-revenue or idea-stage companies.",
-    "applicationDeadline": "Not currently open — TinySeed skipped the Fall 2026 batch; next accelerator batch is Spring 2027 (application dates not yet announced)",
-    "applicationWindow": "Historically two cohorts/year (Spring and Fall); no Fall 2026 batch — applications resume for Spring 2027",
+    "applicationDeadline": "Not disclosed (opens February 2027)",
+    "applicationWindow": "Spring 2027 applications open in February 2027",
     "applyLink": "https://apply.tinyseed.com/",
     "website": "https://tinyseed.com/",
     "description": "TinySeed is the leading remote accelerator built specifically for bootstrapped/independent B2B SaaS founders who want to grow a durable, profitable business rather than chase hypergrowth. It provides year-long funding, mentorship, and a tight-knit founder community instead of a short in-person sprint.",
@@ -3192,7 +3192,12 @@ window.OPPORTUNITIES = [
       "Riverside.fm",
       "ScatterSpoke"
     ],
-    "lastVerified": "2026-10-15"
+    "lastVerified": "2026-12-11",
+    "suggested": {
+      "rank": 19,
+      "why": "A year-long remote program made for B2B SaaS, with funding for each founder.",
+      "note": "Opens in February. It usually wants at least $500 in monthly recurring revenue."
+    }
   },
   {
     "id": "greentown-labs",
@@ -6067,24 +6072,30 @@ window.OPPORTUNITIES = [
       "Deep Tech"
     ],
     "stage": "Pre-seed",
-    "fundingAmount": "$100,000–$250,000 first check, customized per founder",
-    "equity": "4-7% equity (typical range; negotiated per deal)",
-    "programLength": "Not a fixed-length cohort — ongoing campus membership; applicants first build on campus for 1-2 weeks before an investment decision",
+    "fundingAmount": "Frontier I: up to $200,000, plus $2M+ in perks",
+    "equity": "Not disclosed for Frontier I (4-7% was typical of earlier first checks)",
+    "programLength": "Frontier I: 9 weeks (January 21 to April 2, 2027)",
     "format": "In-person, San Francisco, CA (42,000 sq ft Fort Mason campus with desk, hardware lab, and on-site resources)",
-    "eligibility": "Early-stage founders solving hard problems in emerging domains (AI, AR/VR, B2B, hardware, robotics, and more); many members also go through other accelerators like YC and return to F.Inc's campus afterward",
-    "applicationDeadline": "No fixed deadline posted — Blueprint II cohort has already started (fall 2026); general applications via f.inc with a response within about a month",
-    "applicationWindow": "Rolling, year-round",
+    "eligibility": "Deeply technical, ambitious founders building frontier technology; 25 teams per program, working from the San Francisco campus",
+    "applicationDeadline": "December 20, 2026 (Frontier I; decisions by January 15, program starts January 21, 2027)",
+    "applicationWindow": "Frontier I applications open until December 20, 2026",
     "applyLink": "https://f.inc/apply",
     "website": "https://f.inc/",
-    "description": "Founders, Inc. (F.Inc) is a San Francisco investor and startup campus at Fort Mason offering $100K-$250K first checks alongside long-term physical workspace, a hardware lab, and community — positioned as an ongoing home for founders rather than a fixed-length cohort program.",
+    "description": "Founders, Inc. is a San Francisco investor and startup campus. Its Frontier I program funds 25 teams with up to $200K each for nine weeks of building on campus, with support on fundraising, go-to-market, product and media.",
     "highlights": [
-      "$100K-$250K first check for 4-7% equity",
-      "Not time-boxed — founders can stay and keep building long-term",
-      "42,000 sq ft Fort Mason campus with hardware lab, gym, and media resources",
-      "Many founders cycle through YC or other accelerators and return to F.Inc afterward"
+      "Up to $200K and $2M+ in perks",
+      "25 teams building side by side for nine weeks",
+      "Dedicated campus space in San Francisco",
+      "Support on fundraising, go-to-market, product and media"
     ],
     "notableAlumni": [],
-    "lastVerified": "2026-10-15"
+    "lastVerified": "2026-12-11",
+    "source": "https://f.inc/",
+    "suggested": {
+      "rank": 4,
+      "why": "Backs very early technical teams with up to $200,000, and has invested in AI video before.",
+      "note": "Closes December 20. This program leans toward hardware and deep tech, and runs nine weeks in San Francisco."
+    }
   },
   {
     "id": "greylock-edge",
@@ -6202,24 +6213,30 @@ window.OPPORTUNITIES = [
       "General/Any"
     ],
     "stage": "Pre-seed",
-    "fundingAmount": "$500,000-$2,000,000+ typical check (as low as $50,000 in some cases); median check size $500K-$1M",
-    "equity": "Deal-specific equity via a YC-style SAFE (percentage negotiated per company, not publicly fixed)",
-    "programLength": "Not a fixed cohort — direct investment relationship; also runs a separate Founders-in-Residence (FIR) program for pre-idea builders without a startup yet",
-    "format": "Remote — application and investment process conducted virtually, no residency required",
-    "eligibility": "Pre-traction, pre-everything (idea to early-product) founders building venture-scale companies; the Founders-in-Residence track is also open to aspiring founders without a concrete idea yet",
-    "applicationDeadline": "Rolling — no fixed deadline for general pitch submissions",
-    "applicationWindow": "Rolling, year-round",
+    "fundingAmount": "Founders-in-Residence: $250,000–$750,000 on customized terms (its FAQ says at least $100,000)",
+    "equity": "Customized terms per company; percentage not published",
+    "programLength": "2 months (Founders-in-Residence)",
+    "format": "In-person in San Francisco (South Park); teams that can't be there are still encouraged to apply",
+    "eligibility": "Technical builders with a bias for speed, typically 2+ years of work experience, full-time or about to be; solo founders and teams, with no traction or idea required",
+    "applicationDeadline": "Rolling (spring starts Feb 2027)",
+    "applicationWindow": "Rolling, year-round; the spring program starts February 1, 2027",
     "applyLink": "https://www.afore.vc/residence",
     "website": "https://www.afore.vc/",
-    "description": "Afore Capital is a San Francisco pre-seed venture fund (Fund IV: $185M; $500M+ total AUM) investing $500K-$2M+ in pre-traction founders via YC-style SAFEs, alongside a separate Founders-in-Residence program for people with conviction but no concrete startup idea yet.",
+    "description": "Afore Capital is a San Francisco pre-seed venture firm that invests before traction. Its two-month Founders-in-Residence program takes about 10 teams at a time, helps them sign their first five design customers, and ends with a showcase for 200+ investors.",
     "highlights": [
-      "$500K-$2M+ typical check size at pre-seed",
-      "YC-style SAFE, terms negotiated per company",
-      "Founders-in-Residence track for pre-idea builders",
-      "$500M+ total assets under management across its funds"
+      "Invests before traction, in solo founders and teams",
+      "Aims for your first five design customers",
+      "Spring and fall showcase with 200+ investors",
+      "Funding decisions year-round, without waiting for a cohort"
     ],
     "notableAlumni": [],
-    "lastVerified": "2026-10-19"
+    "lastVerified": "2026-12-11",
+    "source": "https://www.afore.vc/residence",
+    "suggested": {
+      "rank": 6,
+      "why": "Invests before traction, and its residency is built around signing your first five design customers.",
+      "note": "In person in San Francisco from February 1. Aimed at technical founders working full-time."
+    }
   },
   {
     "id": "sku-austin",
@@ -10941,7 +10958,7 @@ window.OPPORTUNITIES = [
     "notableAlumni": [],
     "lastVerified": "2026-09-14",
     "suggested": {
-      "rank": 9,
+      "rank": 14,
       "why": "Writes $150,000 first checks on an MVP alone, with no revenue needed and decisions after one or two calls.",
       "note": "Expects founders to be full-time."
     }
@@ -11007,7 +11024,7 @@ window.OPPORTUNITIES = [
     "notableAlumni": [],
     "lastVerified": "2026-09-14",
     "suggested": {
-      "rank": 16,
+      "rank": 23,
       "why": "Often the first institutional check for first-time founders before product-market fit, through a public pitch form.",
       "note": "Typical checks are $250,000 to $500,000."
     }
@@ -11281,7 +11298,7 @@ window.OPPORTUNITIES = [
     "notableAlumni": [],
     "lastVerified": "2026-10-15",
     "suggested": {
-      "rank": 19,
+      "rank": 26,
       "why": "A year of free AI voice for video narration, which lowers the cost of every video you make.",
       "note": "Agencies are not eligible, so apply as Playground the product, not as a services business."
     }
@@ -17939,8 +17956,13 @@ window.OPPORTUNITIES = [
       "$1B+ AUM; offices in NYC and Boston"
     ],
     "notableAlumni": [],
-    "lastVerified": "2026-10-16",
-    "source": "https://www.flybridge.com ; https://www.flybridge.com/ideas/the-bow/announcing-flybridge-2025"
+    "lastVerified": "2026-12-11",
+    "source": "https://www.flybridge.com ; https://www.flybridge.com/ideas/the-bow/announcing-flybridge-2025",
+    "suggested": {
+      "rank": 9,
+      "why": "Its Next Wave funds write $50,000 to $250,000 checks into pre-seed teams, and agent-based business software is a core focus.",
+      "note": "Next Wave is several funds, some limited to certain founders, such as HBS graduates. Ask which one fits."
+    }
   },
   {
     "id": "bloomberg-beta",
@@ -19550,8 +19572,13 @@ window.OPPORTUNITIES = [
       "Exits include Metaplane (to Datadog, 2025)"
     ],
     "notableAlumni": [],
-    "lastVerified": "2026-10-16",
-    "source": "https://www.stage2.capital ; https://f4.fund/firms/stage-2-capital"
+    "lastVerified": "2026-12-11",
+    "source": "https://www.stage2.capital ; https://f4.fund/firms/stage-2-capital",
+    "suggested": {
+      "rank": 15,
+      "why": "Backed by 1,000+ sales and marketing leaders, who can be customers and advisors as well as investors.",
+      "note": "Checks start at $200,000, and it looks for a clear go-to-market plan."
+    }
   },
   {
     "id": "protagonist",
@@ -20479,7 +20506,7 @@ window.OPPORTUNITIES = [
     "lastVerified": "2026-10-16",
     "source": "https://www.ldv.co ; https://www.ldv.co/blog/ldv-capital-raised-fourth-fund-to-continue-investing-in-people-building-businesses-powered-by-visual-technologies-and-artificial-intelligence",
     "suggested": {
-      "rank": 17,
+      "rank": 24,
       "why": "Invests specifically in visual technology: computer vision, video and AI. Few funds know your category better.",
       "note": "Prefers deep technical teams, so lead with how the recording and editing agent works."
     }
@@ -20931,7 +20958,7 @@ window.OPPORTUNITIES = [
     "lastVerified": "2026-10-16",
     "source": "https://weekend.fund",
     "suggested": {
-      "rank": 6,
+      "rank": 11,
       "why": "Run by Product Hunt founder Ryan Hoover. Launches are your whole market, and the fund can open doors in that community.",
       "note": "Pitch by email; lead with a launch video made in Playground."
     }
@@ -24918,7 +24945,7 @@ window.OPPORTUNITIES = [
     "lastVerified": "2026-10-16",
     "source": "https://founder.university/",
     "suggested": {
-      "rank": 12,
+      "rank": 18,
       "why": "A remote program for early product teams that invests $25,000 or $125,000 in its best graduates and feeds the LAUNCH Accelerator.",
       "note": "Investment goes only to top graduates. The next cohort starts in early 2027."
     }
@@ -25108,7 +25135,7 @@ window.OPPORTUNITIES = [
     "lastVerified": "2026-12-11",
     "source": "https://www.deel.com/the-pitch-by-deel/",
     "suggested": {
-      "rank": 4,
+      "rank": 8,
       "why": "A three-minute application, any industry, with Product Hunt among the judges. A strong demo video is your product, so the format suits you.",
       "note": "Opens in early January 2027."
     }
@@ -26049,7 +26076,7 @@ window.OPPORTUNITIES = [
     "lastVerified": "2026-10-19",
     "source": "https://sdac.sdsu.edu/startups-seeking-investors",
     "suggested": {
-      "rank": 13,
+      "rank": 20,
       "why": "A direct route to a group of angel investors, open to any early-stage company incorporated in the US.",
       "note": "Application fee of $49; the finale is May 21, 2027."
     }
@@ -30826,7 +30853,7 @@ window.OPPORTUNITIES = [
     "source": "https://www.1752.vc/accelerate",
     "isNew": true,
     "suggested": {
-      "rank": 3,
+      "rank": 7,
       "why": "Remote-first and starts when you are accepted, so you can keep running pilots. Wants a product in market and some early traction.",
       "note": "Valuation cap is at most $3.5M."
     }
@@ -31335,7 +31362,7 @@ window.OPPORTUNITIES = [
     "source": "https://seattleangelconference.com/startup-information/",
     "isNew": true,
     "suggested": {
-      "rank": 14,
+      "rank": 21,
       "why": "Angels pool $100,000 to $200,000 for one winning pre-seed or seed company, in any sector.",
       "note": "Application fee of $100 and a complete Gust profile. Confirm the deadline and any location rules on Gust."
     }
@@ -31450,7 +31477,7 @@ window.OPPORTUNITIES = [
     "source": "https://entrepreneurshipworldcup.com/",
     "isNew": true,
     "suggested": {
-      "rank": 15,
+      "rank": 22,
       "why": "Equity-free prizes up to $200,000. The early-stage track wants a registered company with a working product and early users.",
       "note": "One entry per startup; finals are in Riyadh. Due May 31, so it can wait."
     }
@@ -31488,7 +31515,7 @@ window.OPPORTUNITIES = [
     "source": "https://www.dubaichamberdigital.com/en/create-ai-agents",
     "isNew": true,
     "suggested": {
-      "rank": 8,
+      "rank": 13,
       "why": "Equity-free grants of $150,000 for AI agents at prototype or early-MVP stage. Playground's recording agent could qualify.",
       "note": "Not for fully commercialized products. Finals are in Dubai, and the exact January deadline is not published."
     }
@@ -31885,7 +31912,7 @@ window.OPPORTUNITIES = [
     "source": "https://www.teamworthy.com/founder-fellowship",
     "isNew": true,
     "suggested": {
-      "rank": 5,
+      "rank": 10,
       "why": "Backs co-founder teams with a deck and a working demo through a 12-week spring program, with a first check and tool credits.",
       "note": "Kickoff is March 10, 2027 in New York. No deadline is published, so apply early."
     }
@@ -31957,7 +31984,7 @@ window.OPPORTUNITIES = [
     "source": "https://betafund.ai/fellowship",
     "isNew": true,
     "suggested": {
-      "rank": 7,
+      "rank": 12,
       "why": "Looks for agent-native products. Playground's agent operates and films a real app, which fits that thesis closely.",
       "note": "$200,000 for 3% first; the rest of the $2M depends on later rounds and conditions."
     }
@@ -32832,7 +32859,7 @@ window.OPPORTUNITIES = [
     "source": "https://vela.partners/contact",
     "isNew": true,
     "suggested": {
-      "rank": 18,
+      "rank": 25,
       "why": "Invests only in AI, from inception, with checks of $100,000 to $500,000.",
       "note": "Check size is for seed rounds, so ask about pre-seed."
     }
@@ -33509,6 +33536,123 @@ window.OPPORTUNITIES = [
     ],
     "lastVerified": "2026-12-11",
     "source": "https://www.cofounderscapital.com/contact/",
+    "isNew": true
+  },
+  {
+    "id": "irishangels",
+    "name": "IrishAngels",
+    "category": "VC Fund",
+    "region": "US",
+    "country": "USA (nationwide)",
+    "focusAreas": [
+      "General/Any",
+      "B2B SaaS",
+      "Fintech",
+      "Consumer"
+    ],
+    "stage": "Pre-seed",
+    "fundingAmount": "Check size not disclosed",
+    "equity": "Equity investment; terms not disclosed",
+    "programLength": "N/A — venture investment, no program or cohort",
+    "format": "Direct investment — pitch the firm via its website or contact details",
+    "eligibility": "Pre-seed and seed startups; the team invests across B2B SaaS, vertical SaaS, fintech, consumer, and supply chain and logistics. The site does not state that founders need a Notre Dame connection.",
+    "applicationDeadline": "Rolling",
+    "applicationWindow": "Rolling — pitch any time",
+    "applyLink": "mailto:admin@irishangels.com",
+    "website": "https://www.irishangels.com",
+    "description": "IrishAngels is a network of 200+ investors built around Notre Dame alumni, investing at pre-seed and seed. It reports $70M deployed across 110+ portfolio companies.",
+    "highlights": [
+      "200+ member investor network",
+      "$70M deployed across 110+ companies",
+      "Invests at pre-seed and seed",
+      "No public application form; contact by email"
+    ],
+    "notableAlumni": [
+      "TradingView",
+      "Hallow",
+      "Soona",
+      "The Mom Project"
+    ],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.irishangels.com",
+    "isNew": true,
+    "suggested": {
+      "rank": 2,
+      "why": "An angel network built around Notre Dame alumni, so a Notre Dame tie is a warm way in. It invests at pre-seed, with B2B SaaS among its main areas.",
+      "note": "There is no application form. An introduction beats a cold email."
+    }
+  },
+  {
+    "id": "runway-fund",
+    "name": "Runway Fund",
+    "category": "VC Fund",
+    "region": "US",
+    "country": "USA (nationwide)",
+    "focusAreas": [
+      "AI/ML",
+      "Gaming/Media"
+    ],
+    "stage": "Pre-seed",
+    "fundingAmount": "Generally up to $500,000",
+    "equity": "Equity investment; terms not disclosed",
+    "programLength": "N/A — venture investment, no program or cohort",
+    "format": "Direct investment — pitch the firm via its website or contact details",
+    "eligibility": "Pre-seed and seed companies in AI research, new AI applications, and new media and content",
+    "applicationDeadline": "Rolling",
+    "applicationWindow": "Rolling — pitch any time",
+    "applyLink": "mailto:fund@runwayml.com",
+    "website": "https://runwayml.com/news/introducing-runway-fund",
+    "description": "Runway Fund is the investment arm of AI video company Runway, announced in March 2026 with up to $10M to start. It backs early companies building across AI, media and world simulation.",
+    "highlights": [
+      "Checks generally up to $500K",
+      "Run by a leading AI video company",
+      "Focus includes new AI applications and new media",
+      "Pitch directly by email"
+    ],
+    "notableAlumni": [
+      "Cartesia",
+      "LanceDB",
+      "Tamarind Bio"
+    ],
+    "lastVerified": "2026-12-11",
+    "source": "https://runwayml.com/news/introducing-runway-fund",
+    "isNew": true,
+    "suggested": {
+      "rank": 3,
+      "why": "Run by a leading AI video company, and looking for new AI applications and new kinds of media, which is where Playground sits.",
+      "note": "Runway sells creative and advertising tools of its own, so expect some overlap. Pitch by email."
+    }
+  },
+  {
+    "id": "hubspot-next-big-aidea",
+    "name": "HubSpot for Startups: The Next Big AIdea",
+    "category": "Competition",
+    "region": "US",
+    "country": "USA (nationwide)",
+    "focusAreas": [
+      "AI/ML",
+      "B2B SaaS"
+    ],
+    "stage": "Pre-seed",
+    "fundingAmount": "$50,000 cash, plus $25,000 in AWS credits (2025 edition)",
+    "equity": "No equity taken",
+    "programLength": "One-time competition with a live finale at INBOUND",
+    "format": "Remote application; in-person finale with travel covered (2025 edition)",
+    "eligibility": "US-incorporated, bootstrapped to Series A startups with AI at the core of a working product and some users, revenue, partnerships or pilots",
+    "applicationDeadline": "Closed — register interest for the next edition on the official page",
+    "applicationWindow": "Next edition not announced; interest list is open",
+    "applyLink": "https://www.hubspot.com/startups/ai-pitch-comp",
+    "website": "https://www.hubspot.com/startups/ai-pitch-comp",
+    "description": "A HubSpot for Startups competition where AI startups apply with a 60-second video. Five finalists pitch live at INBOUND for $50,000 and exposure across HubSpot Media.",
+    "highlights": [
+      "$50,000 cash with no equity",
+      "Entry is a 60-second video",
+      "Pilot programs count as traction",
+      "Exposure across HubSpot Media"
+    ],
+    "notableAlumni": [],
+    "lastVerified": "2026-12-11",
+    "source": "https://www.hubspot.com/startups/ai-pitch-comp",
     "isNew": true
   }
 ];
