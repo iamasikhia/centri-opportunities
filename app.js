@@ -9,7 +9,7 @@
     region: new Set(),
     equity: new Set(), // "Equity-free" | "Takes equity"
     format: new Set(), // "In-person" | "Remote" | "Hybrid"
-    statusTab: "all", // all | rolling | dated | closed | toplist | applied
+    statusTab: "all", // all | new | suggested | rolling | dated | closed | toplist | later | applied
     sort: "name",
     topList: loadTopList(), // ids the user has starred; kept per-browser in localStorage
     applied: loadApplied(), // ids the user has applied to; kept per-browser in localStorage
@@ -157,6 +157,7 @@
     if (state.statusTab === "applied") return state.applied.has(item.id);
     if (state.applied.has(item.id)) return false;
     if (state.statusTab === "new") return !!item.isNew;
+    if (state.statusTab === "suggested") return !!item.suggested;
     return true;
   }
 
@@ -273,7 +274,7 @@
       }
       if (!ok) return false;
     }
-    if (!["all", "toplist", "new", "later", "applied"].includes(state.statusTab) && classifyDeadline(item) !== state.statusTab) return false;
+    if (!["all", "toplist", "new", "suggested", "later", "applied"].includes(state.statusTab) && classifyDeadline(item) !== state.statusTab) return false;
     if (state.search) {
       const hay = [
         item.name, item.description, item.eligibility, item.country, item.region,
@@ -298,6 +299,9 @@
   function sortItems(items) {
     const arr = items.slice();
     switch (state.sort) {
+      case "suggested":
+        arr.sort((a, b) => a.suggested.rank - b.suggested.rank);
+        break;
       case "funding":
         arr.sort((a, b) => fundingScore(b) - fundingScore(a));
         break;
@@ -412,12 +416,24 @@
     return `<button class="toplist-btn applied-btn${applied ? " active" : ""}${withLabel ? " with-label" : ""}" data-applied-id="${escapeHtml(item.id)}" title="${label}" aria-pressed="${applied}" aria-label="${label}: ${escapeHtml(item.name)}">${CHECK_ICON}${withLabel ? `<span>${applied ? "Applied" : "Mark as applied"}</span>` : ""}</button>`;
   }
 
+  // Suggested top list entries carry { rank, why, note } in data.js.
+  function suggestionBlock(item) {
+    const { why, note } = item.suggested;
+    return `
+      <div class="suggestion">
+        <div class="term-label">Why it fits Centri</div>
+        <p>${escapeHtml(why)}</p>
+        ${note ? `<p class="suggestion-note"><b>Keep in mind:</b> ${escapeHtml(note)}</p>` : ""}
+      </div>`;
+  }
+
   function cardTemplate(item) {
+    const suggestedView = state.statusTab === "suggested";
     const tags = (item.focusAreas || []).map((f) => `<span class="tag">${escapeHtml(f)}</span>`).join("");
     return `
       <article class="card" data-id="${escapeHtml(item.id)}">
         <div class="card-top">
-          <div class="card-title">${escapeHtml(item.name)}</div>
+          <div class="card-title">${suggestedView ? `<span class="suggestion-rank">${item.suggested.rank}</span>` : ""}${escapeHtml(item.name)}</div>
           <div class="card-cat">${escapeHtml(item.category || "")}</div>
         </div>
         <div class="card-meta">
@@ -425,7 +441,7 @@
           <span class="meta-pill">${escapeHtml(item.stage || "")}</span>
           <span class="meta-pill">${escapeHtml(formatBucket(item))}</span>
         </div>
-        <p class="card-desc">${escapeHtml(item.description || "")}</p>
+        ${suggestedView ? suggestionBlock(item) : `<p class="card-desc">${escapeHtml(item.description || "")}</p>`}
         <div class="card-terms">
           <div><div class="term-label">Funding</div><div class="term-value">${escapeHtml(item.fundingAmount || "Unknown")}</div></div>
           <div><div class="term-label">Cost</div><div class="term-value">${escapeHtml(item.equity || "Unknown")}</div></div>
@@ -456,6 +472,7 @@
       <div class="overlay-sub">${escapeHtml(item.category || "")} · ${escapeHtml(item.region || "")}${item.country ? " · " + escapeHtml(item.country) : ""} · ${escapeHtml(item.stage || "")}</div>
       <div class="card-tags" style="margin-bottom:14px;">${tags}</div>
 
+      ${item.suggested ? `<div class="overlay-section">${suggestionBlock(item)}</div>` : ""}
       <div class="overlay-section">
         <h4>Overview</h4>
         <p>${escapeHtml(item.description || "No description available.")}</p>
@@ -540,11 +557,30 @@
     if (e.key === "Escape") closeDetail();
   });
 
+  // The suggested tab opens in its own ranked order; leaving it restores the
+  // sort that was in use before. Its sort option only exists on that tab.
+  let previousSort = state.sort;
+  function setStatusTab(key) {
+    if (key === state.statusTab) return;
+    if (key === "suggested") {
+      previousSort = state.sort;
+      state.sort = "suggested";
+      els.sort.add(new Option("Suggested order", "suggested"), 0);
+    } else if (state.statusTab === "suggested") {
+      if (state.sort === "suggested") state.sort = previousSort;
+      els.sort.querySelector('option[value="suggested"]').remove();
+    }
+    els.sort.value = state.sort;
+    state.statusTab = key;
+  }
+
   function renderStatusTabs() {
     const newCount = DATA.filter((d) => d.isNew).length;
+    const suggestedCount = DATA.filter((d) => d.suggested && !state.applied.has(d.id)).length;
     const tabs = [
       { key: "all", label: "All" },
       ...(newCount ? [{ key: "new", label: "New", count: newCount }] : []),
+      { key: "suggested", label: "Suggested top list", count: suggestedCount },
       { key: "rolling", label: "Rolling / Ongoing" },
       { key: "dated", label: "Has a deadline" },
       { key: "closed", label: "Closed / Inactive" },
@@ -558,7 +594,7 @@
       btn.className = "status-tab" + (state.statusTab === t.key ? " active" : "");
       btn.innerHTML = escapeHtml(t.label) + (t.count ? ` <span class="tab-count">${t.count}</span>` : "");
       btn.addEventListener("click", () => {
-        state.statusTab = t.key;
+        setStatusTab(t.key);
         renderAll();
       });
       els.statusTabs.appendChild(btn);
@@ -621,7 +657,7 @@
 
   function clearAllFilters() {
     ["category", "stage", "focus", "region", "equity", "format"].forEach((k) => state[k].clear());
-    state.statusTab = "all";
+    setStatusTab("all");
     state.search = "";
     els.search.value = "";
     renderAll();

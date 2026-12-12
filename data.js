@@ -18,7 +18,7 @@ window.OPPORTUNITIES = [
     "programLength": "3 months (batch), ongoing alumni support after",
     "format": "In-person, San Francisco, CA (3-day kickoff plus weekly in-person events)",
     "eligibility": "Founders (individuals or teams) at any stage from idea to early revenue, building a technology company; open globally but founders must relocate to San Francisco for the batch.",
-    "applicationDeadline": "November 2, 2026, 8:00 PM PT (Winter 2027 batch on-time deadline; decisions by December 11; late applications still considered)",
+    "applicationDeadline": "February 15, 2027, 8:00 PM PT (Spring 2027 batch, March to June in San Francisco; on-time applicants hear back by March 5; late applications still considered)",
     "applicationWindow": "Quarterly batches (Winter, Spring, Summer, Fall)",
     "applyLink": "https://www.ycombinator.com/apply",
     "website": "https://www.ycombinator.com",
@@ -36,7 +36,12 @@ window.OPPORTUNITIES = [
       "DoorDash",
       "Instacart"
     ],
-    "lastVerified": "2026-10-15"
+    "lastVerified": "2026-12-11",
+    "suggested": {
+      "rank": 1,
+      "why": "You fit the profile: a two-founder team selling AI software to other software companies, with a live product. Fellow batch companies are also your exact customers.",
+      "note": "Requires being in San Francisco from March to June."
+    }
   },
   {
     "id": "sequoia-arc",
@@ -253,7 +258,12 @@ window.OPPORTUNITIES = [
       "August",
       "Third Space"
     ],
-    "lastVerified": "2026-10-15"
+    "lastVerified": "2026-10-15",
+    "suggested": {
+      "rank": 10,
+      "why": "Backs early AI and B2B software, and its founder network is full of companies about to launch.",
+      "note": "Very selective, takes 10% for the first $500,000, and runs in person in San Francisco. Applying now counts for the residency after February."
+    }
   },
   {
     "id": "plug-and-play-tech-center",
@@ -651,7 +661,12 @@ window.OPPORTUNITIES = [
       "Nova Credit",
       "Cardless"
     ],
-    "lastVerified": "2026-10-15"
+    "lastVerified": "2026-10-15",
+    "suggested": {
+      "rank": 11,
+      "why": "Takes pre-seed teams all year, with hands-on help on go-to-market and the next raise.",
+      "note": "In person for 12 weeks; equity varies by deal."
+    }
   },
   {
     "id": "pear-vc-fellowship",
@@ -871,7 +886,7 @@ window.OPPORTUNITIES = [
     "programLength": "Roughly 2 months from info session/application to finals (finals typically held in April)",
     "format": "In-person (Notre Dame, South Bend, IN)",
     "eligibility": "Open to Notre Dame students, faculty, staff, and alumni across all majors, plus local community members (St. Joseph, Elkhart, LaPorte, Marshall counties), students from nearby partner universities, and regional high schoolers. Ventures must have <$500K cumulative revenue, <$500K external financing, and be <3 years old; non-student teams advancing past Round 1 must add a student participant.",
-    "applicationDeadline": "Not currently open — 2026 competition closed; next cycle (2027) expected to open around September 2026 based on prior-year pattern",
+    "applicationDeadline": "Not currently open — a third-party listing says 2027 Round 1 submissions were due November 8, 2026 (finals April 21–24, 2027); confirm with the IDEA Center",
     "applicationWindow": "Annual (applications typically open Sept-Nov; finals held in April)",
     "applyLink": "https://notredame.startupforge.app/p/mccloskey",
     "website": "https://ideacenter.nd.edu/student-entrepreneurship/co-curricular-student-entrepreneurship/competitions-awards-and-programs/mccloskey-new-venture-competition/",
@@ -886,7 +901,7 @@ window.OPPORTUNITIES = [
       "Better World Books",
       "Runwayz"
     ],
-    "lastVerified": "2026-10-19"
+    "lastVerified": "2026-12-11"
   },
   {
     "id": "race-to-revenue",
@@ -1053,7 +1068,12 @@ window.OPPORTUNITIES = [
       "Portfolio has raised $1B+ in follow-on funding"
     ],
     "notableAlumni": [],
-    "lastVerified": "2026-10-15"
+    "lastVerified": "2026-10-15",
+    "suggested": {
+      "rank": 2,
+      "why": "Made for pre-seed B2B software with an MVP in market, and strong on sales and go-to-market help, which is what turns pilots into paying teams.",
+      "note": "Takes 7.5% equity for $100,000. The next program starts in January, so ask which cohort is open."
+    }
   },
   {
     "id": "era-entrepreneurs-roundtable-accelerator",
@@ -1926,7 +1946,12 @@ window.OPPORTUNITIES = [
       "Snorkel AI",
       "TruLite Health"
     ],
-    "lastVerified": "2026-07-12"
+    "lastVerified": "2026-07-12",
+    "suggested": {
+      "rank": 20,
+      "why": "Free Azure credits with no funding or revenue required, useful for AI and rendering costs.",
+      "note": "Credits come in tiers; the full $150,000 is not automatic."
+    }
   },
   {
     "id": "nvidia-inception",
@@ -10914,7 +10939,12 @@ window.OPPORTUNITIES = [
       "No warm intro required — public online pitch process"
     ],
     "notableAlumni": [],
-    "lastVerified": "2026-09-14"
+    "lastVerified": "2026-09-14",
+    "suggested": {
+      "rank": 9,
+      "why": "Writes $150,000 first checks on an MVP alone, with no revenue needed and decisions after one or two calls.",
+      "note": "Expects founders to be full-time."
+    }
   },
   {
     "id": "1517-fund",
@@ -10975,7 +11005,12 @@ window.OPPORTUNITIES = [
       "Open to founders across the US, Canada, and Mexico"
     ],
     "notableAlumni": [],
-    "lastVerified": "2026-09-14"
+    "lastVerified": "2026-09-14",
+    "suggested": {
+      "rank": 16,
+      "why": "Often the first institutional check for first-time founders before product-market fit, through a public pitch form.",
+      "note": "Typical checks are $250,000 to $500,000."
+    }
   },
   {
     "id": "open-accelerator-residency",
@@ -11244,7 +11279,12 @@ window.OPPORTUNITIES = [
     ],
     "source": "https://elevenlabs.io/startup-grants",
     "notableAlumni": [],
-    "lastVerified": "2026-10-15"
+    "lastVerified": "2026-10-15",
+    "suggested": {
+      "rank": 19,
+      "why": "A year of free AI voice for video narration, which lowers the cost of every video you make.",
+      "note": "Agencies are not eligible, so apply as Playground the product, not as a services business."
+    }
   },
   {
     "id": "snowflake-startup-accelerator",
@@ -20437,7 +20477,12 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-16",
-    "source": "https://www.ldv.co ; https://www.ldv.co/blog/ldv-capital-raised-fourth-fund-to-continue-investing-in-people-building-businesses-powered-by-visual-technologies-and-artificial-intelligence"
+    "source": "https://www.ldv.co ; https://www.ldv.co/blog/ldv-capital-raised-fourth-fund-to-continue-investing-in-people-building-businesses-powered-by-visual-technologies-and-artificial-intelligence",
+    "suggested": {
+      "rank": 17,
+      "why": "Invests specifically in visual technology: computer vision, video and AI. Few funds know your category better.",
+      "note": "Prefers deep technical teams, so lead with how the recording and editing agent works."
+    }
   },
   {
     "id": "53-stations",
@@ -20884,7 +20929,12 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-16",
-    "source": "https://weekend.fund"
+    "source": "https://weekend.fund",
+    "suggested": {
+      "rank": 6,
+      "why": "Run by Product Hunt founder Ryan Hoover. Launches are your whole market, and the fund can open doors in that community.",
+      "note": "Pitch by email; lead with a launch video made in Playground."
+    }
   },
   {
     "id": "blackhorn-ventures",
@@ -24315,8 +24365,8 @@ window.OPPORTUNITIES = [
     "programLength": "6 weeks",
     "format": "Hybrid — remote program with Demo Day in San Francisco",
     "eligibility": "Early-stage (pre-seed) AI builders able to commit to the full 6-week program; not subject to U.S. sanctions restrictions (based on 2026 cohort terms)",
-    "applicationDeadline": "Opening soon — Vercel says it will open applications for the next cohort later in 2026",
-    "applicationWindow": "Next cohort applications expected later in 2026; 2026 cohort ran ~6 weeks ending at an April 16 Demo Day",
+    "applicationDeadline": "Closed for 2027 — the program, now called Vercel X, runs January 19 to March 2, 2027",
+    "applicationWindow": "2027 applications have closed; next window not announced",
     "applyLink": "https://vercel.com/ai-accelerator",
     "website": "https://vercel.com/ai-accelerator",
     "description": "The Vercel AI Accelerator is a six-week program for roughly 40 early-stage AI teams who build alongside Vercel and partner AI companies. Each 2026 team received over $200K in credits across the AI stack, weekly fireside chats and workshops, and a Demo Day pitch to investors in San Francisco.",
@@ -24325,10 +24375,10 @@ window.OPPORTUNITIES = [
       "$8M+ partner credit pool",
       "Weekly fireside chats and workshops",
       "Investor Demo Day in San Francisco",
-      "Next cohort applications opening later in 2026"
+      "Now called Vercel X; 2027 applications have closed"
     ],
     "notableAlumni": [],
-    "lastVerified": "2026-10-16",
+    "lastVerified": "2026-12-11",
     "source": "https://vercel.com/blog/2026-vercel-ai-accelerator-recap"
   },
   {
@@ -24866,7 +24916,12 @@ window.OPPORTUNITIES = [
     ],
     "notableAlumni": [],
     "lastVerified": "2026-10-16",
-    "source": "https://founder.university/"
+    "source": "https://founder.university/",
+    "suggested": {
+      "rank": 12,
+      "why": "A remote program for early product teams that invests $25,000 or $125,000 in its best graduates and feeds the LAUNCH Accelerator.",
+      "note": "Investment goes only to top graduates. The next cohort starts in early 2027."
+    }
   },
   {
     "id": "generator-residency",
@@ -25038,8 +25093,8 @@ window.OPPORTUNITIES = [
     "programLength": "Regional finals then global finale",
     "format": "In person — 2-minute live pitch at a regional final; winners travel to global finale",
     "eligibility": "Pre-seed, seed or Series A startups in any country and industry; full-time founders; registered legal entity; MVP expected",
-    "applicationDeadline": "Rolling (2027 season pre-applications open)",
-    "applicationWindow": "Waitlist / pre-apply open for 2027; 2026 regional finals ran March–May",
+    "applicationDeadline": "Not disclosed (opens early January 2027)",
+    "applicationWindow": "2027 applications open early January 2027; regional finals in 13 cities",
     "applyLink": "https://www.deel.com/the-pitch-by-deel/",
     "website": "https://www.deel.com/the-pitch-by-deel/",
     "description": "The Pitch by Deel is a global startup competition with regional finals around the world and a global finale. In 2026, up to 100 regional winners received $50K and up to 10 champions received $1M in uncapped SAFE investment.",
@@ -25050,8 +25105,13 @@ window.OPPORTUNITIES = [
       "Pre-apply now for the 2027 season"
     ],
     "notableAlumni": [],
-    "lastVerified": "2026-10-16",
-    "source": "https://www.deel.com/the-pitch-by-deel/"
+    "lastVerified": "2026-12-11",
+    "source": "https://www.deel.com/the-pitch-by-deel/",
+    "suggested": {
+      "rank": 4,
+      "why": "A three-minute application, any industry, with Product Hunt among the judges. A strong demo video is your product, so the format suits you.",
+      "note": "Opens in early January 2027."
+    }
   },
   {
     "id": "nasa-techleap-orbital-clarity-challenge",
@@ -25987,7 +26047,12 @@ window.OPPORTUNITIES = [
       "Vayim Inc."
     ],
     "lastVerified": "2026-10-19",
-    "source": "https://sdac.sdsu.edu/startups-seeking-investors"
+    "source": "https://sdac.sdsu.edu/startups-seeking-investors",
+    "suggested": {
+      "rank": 13,
+      "why": "A direct route to a group of angel investors, open to any early-stage company incorporated in the US.",
+      "note": "Application fee of $49; the finale is May 21, 2027."
+    }
   },
   {
     "id": "mn-cup-2027",
@@ -30759,7 +30824,12 @@ window.OPPORTUNITIES = [
     ],
     "lastVerified": "2026-12-11",
     "source": "https://www.1752.vc/accelerate",
-    "isNew": true
+    "isNew": true,
+    "suggested": {
+      "rank": 3,
+      "why": "Remote-first and starts when you are accepted, so you can keep running pilots. Wants a product in market and some early traction.",
+      "note": "Valuation cap is at most $3.5M."
+    }
   },
   {
     "id": "marl-accelerator",
@@ -31263,7 +31333,12 @@ window.OPPORTUNITIES = [
     ],
     "lastVerified": "2026-12-11",
     "source": "https://seattleangelconference.com/startup-information/",
-    "isNew": true
+    "isNew": true,
+    "suggested": {
+      "rank": 14,
+      "why": "Angels pool $100,000 to $200,000 for one winning pre-seed or seed company, in any sector.",
+      "note": "Application fee of $100 and a complete Gust profile. Confirm the deadline and any location rules on Gust."
+    }
   },
   {
     "id": "south-summit-madrid-2027",
@@ -31373,7 +31448,12 @@ window.OPPORTUNITIES = [
     ],
     "lastVerified": "2026-12-11",
     "source": "https://entrepreneurshipworldcup.com/",
-    "isNew": true
+    "isNew": true,
+    "suggested": {
+      "rank": 15,
+      "why": "Equity-free prizes up to $200,000. The early-stage track wants a registered company with a working product and early users.",
+      "note": "One entry per startup; finals are in Riyadh. Due May 31, so it can wait."
+    }
   },
   {
     "id": "create-ai-agents-championship-dubai",
@@ -31406,7 +31486,12 @@ window.OPPORTUNITIES = [
     "notableAlumni": [],
     "lastVerified": "2026-12-11",
     "source": "https://www.dubaichamberdigital.com/en/create-ai-agents",
-    "isNew": true
+    "isNew": true,
+    "suggested": {
+      "rank": 8,
+      "why": "Equity-free grants of $150,000 for AI agents at prototype or early-MVP stage. Playground's recording agent could qualify.",
+      "note": "Not for fully commercialized products. Finals are in Dubai, and the exact January deadline is not published."
+    }
   },
   {
     "id": "consensus-pitchfest-2027",
@@ -31798,7 +31883,12 @@ window.OPPORTUNITIES = [
     ],
     "lastVerified": "2026-12-11",
     "source": "https://www.teamworthy.com/founder-fellowship",
-    "isNew": true
+    "isNew": true,
+    "suggested": {
+      "rank": 5,
+      "why": "Backs co-founder teams with a deck and a working demo through a 12-week spring program, with a first check and tool credits.",
+      "note": "Kickoff is March 10, 2027 in New York. No deadline is published, so apply early."
+    }
   },
   {
     "id": "iterative-sf-fellowship",
@@ -31865,7 +31955,12 @@ window.OPPORTUNITIES = [
     "notableAlumni": [],
     "lastVerified": "2026-12-11",
     "source": "https://betafund.ai/fellowship",
-    "isNew": true
+    "isNew": true,
+    "suggested": {
+      "rank": 7,
+      "why": "Looks for agent-native products. Playground's agent operates and films a real app, which fits that thesis closely.",
+      "note": "$200,000 for 3% first; the rest of the $2M depends on later rounds and conditions."
+    }
   },
   {
     "id": "human-capital-fellowship",
@@ -31885,8 +31980,8 @@ window.OPPORTUNITIES = [
     "programLength": "No fixed start or end date",
     "format": "Hybrid — San Francisco office access; attendance encouraged but not required",
     "eligibility": "Solo founders, co-founder pairs or teams with at least one technical person; no business idea needed; open to students, people working full-time, non-US citizens and founders who have already raised capital",
-    "applicationDeadline": "Rolling",
-    "applicationWindow": "Reviewed on a rolling basis; fellows can start as soon as they are accepted",
+    "applicationDeadline": "Not currently open — the application form says fellowship applications are closed",
+    "applicationWindow": "The program page describes rolling reviews, but its application form is closed",
     "applyLink": "https://hcfellowship.paperform.co/",
     "website": "https://human.capital/hc-fellowship",
     "description": "Human Capital gives exceptional engineers up to $250K with no equity and no obligation to take investment later. Its market research team schedules customer discovery calls for fellows while they search for a company to build.",
@@ -32735,7 +32830,12 @@ window.OPPORTUNITIES = [
     "notableAlumni": [],
     "lastVerified": "2026-12-11",
     "source": "https://vela.partners/contact",
-    "isNew": true
+    "isNew": true,
+    "suggested": {
+      "rank": 18,
+      "why": "Invests only in AI, from inception, with checks of $100,000 to $500,000.",
+      "note": "Check size is for seed rounds, so ask about pre-seed."
+    }
   },
   {
     "id": "ascend-vc",

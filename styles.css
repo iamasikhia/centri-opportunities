@@ -531,6 +531,26 @@ html.dark .apply-btn { background: var(--paper); color: var(--ink); }
 }
 .overlay-links a.secondary:hover { background: var(--surface-2); }
 
+/* ---------- Suggested top list ---------- */
+
+.suggestion { font-size: 13px; line-height: 1.5; color: var(--text); }
+.card .suggestion { flex-grow: 1; }
+.suggestion p, .overlay-section .suggestion p { margin: 4px 0 0; }
+.suggestion .suggestion-note, .overlay-section .suggestion .suggestion-note { margin-top: 8px; color: var(--text-dim); }
+.suggestion-rank {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  margin-right: 8px;
+  padding: 0 6px;
+  border-radius: var(--radius-full);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  font-size: 11.5px;
+}
+
 /* ---------- Top list ---------- */
 
 .card-actions { display: flex; align-items: center; gap: 6px; flex-shrink: 0; margin-left: auto; }
